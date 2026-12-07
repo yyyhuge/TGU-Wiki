@@ -50,8 +50,8 @@ verified: true
 ```bash
 git clone <仓库地址>
 cd tiangong-wiki
-pnpm install
-pnpm dev      # 本地预览 http://localhost:5173
+npm ci
+npm run dev      # 本地预览 http://localhost:5173
 ```
 
 改 `docs/` 下的 Markdown，提交 PR。

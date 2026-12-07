@@ -1,0 +1,14 @@
+{
+  "name": "天工 Wiki｜天津工业大学非官方校园知识库",
+  "short_name": "天工 Wiki",
+  "description": "天津工业大学非官方校园知识库：新生报到、校园生活、选课绩点与成长路径",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#74256a",
+  "icons": [
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

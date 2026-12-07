@@ -5,7 +5,7 @@ import { defineConfig } from 'vitepress'
 /**
  * 单一部署来源：base 只从环境变量读取，CI 与本地保持一致。
  *   VITEPRESS_BASE=/tiangong-wiki/   → GitHub Pages 项目站点
- *   VITEPRESS_BASE 留空              → 根域名（EdgeOne Pages / 自定义域名）
+ *   VITEPRESS_BASE 留空              → 根域名（自定义域名 / 其他静态托管）
  * 不要再改这里的常量，也不要在命令行传 --base（否则 head 与资源前缀会不一致）。
  */
 const normalizeBase = (raw?: string) => {
@@ -16,8 +16,8 @@ const normalizeBase = (raw?: string) => {
 
 const BASE = normalizeBase(process.env.VITEPRESS_BASE)
 const SITE_URL = (process.env.VITEPRESS_SITE_URL ?? '').replace(/\/+$/, '')
-const REPO = process.env.VITEPRESS_REPO ?? 'yyyhuge/tiangong-wiki'
-const SITE_NAME = '天工百科 · TGU-wiki'
+const REPO = process.env.VITEPRESS_REPO ?? 'yyyhuge/TGU-Wiki'
+const SITE_NAME = '天工 Wiki'
 const SITE_DESC =
   '天津工业大学非官方校园知识库：新生报到、校园生活、选课绩点与成长路径'
 
@@ -62,39 +62,162 @@ export default defineConfig({
     // 注意：base 已在上面统一，这里必须用 BASE 拼，不能写死 '/'
     ['link', { rel: 'icon', type: 'image/png', href: `${BASE}favicon.png` }],
     ['link', { rel: 'apple-touch-icon', href: `${BASE}apple-touch-icon.png` }],
+    ['link', { rel: 'manifest', href: `${BASE}site.webmanifest` }],
     ['meta', { name: 'theme-color', content: '#74256a' }],
     ['meta', { name: 'format-detection', content: 'telephone=no' }],
-    ['meta', { name: 'author', content: '天工百科 TGU-wiki 贡献者' }],
+    ['meta', { name: 'author', content: '天工 Wiki 贡献者' }],
     ['meta', { property: 'og:site_name', content: SITE_NAME }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
-    ['meta', { name: 'twitter:card', content: 'summary' }]
+    ['meta', { name: 'keywords', content: '天津工业大学,新生入学,报到流程,选课,绩点,宿舍,食堂,校园攻略,非官方' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
   ],
 
   /**
-   * 按页生成 canonical / og:title / og:description / og:url。
-   * 页面级 description 优先，缺省回落到站点描述。
+   * 按页生成 SEO 元信息：description / keywords / canonical / Open Graph /
+   * Twitter Card / JSON-LD（首页 WebSite + Organization，内页 Article + 面包屑）。
+   * 页面级 description 优先，缺省回落到站点描述；无正式域名时不写绝对地址。
    */
   transformHead({ pageData }) {
-    const title = pageData.frontmatter.title
-      ? `${pageData.frontmatter.title} | ${SITE_NAME}`
-      : pageData.title || SITE_NAME
-    const description =
-      (pageData.frontmatter.description as string) || SITE_DESC
+    const fm = pageData.frontmatter as Record<string, any>
+    const title = fm.title ? `${fm.title} | ${SITE_NAME}` : pageData.title || SITE_NAME
+    const description = (fm.description as string) || SITE_DESC
 
-    const rel = pageData.relativePath
-      .replace(/\.md$/, '')
-      .replace(/(^|\/)index$/, '$1')
-    const pageUrl = origin ? `${origin}${rel}`.replace(/\/+$/, '/') : ''
+    const rel = pageData.relativePath.replace(/\.md$/, '').replace(/(^|\/)index$/, '$1')
+    const isHome = rel === ''
+    const pageUrl = origin ? `${origin}${rel}` : ''
+    const ogImage = `${origin || BASE}og.png`
+
+    const SECTION: Record<string, string> = {
+      guide: '入学',
+      life: '校园生活',
+      study: '学业',
+      growth: '成长',
+      handbook: '学生手册',
+      reference: '资料库',
+      about: '关于本站'
+    }
+    const seg = rel.split('/').filter(Boolean)
 
     const tags: [string, Record<string, string>][] = [
+      ['meta', { name: 'description', content: description }],
+      ['meta', { name: 'robots', content: 'index,follow,max-image-preview:large,max-snippet:-1' }],
       ['meta', { property: 'og:title', content: title }],
-      ['meta', { property: 'og:description', content: description }]
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:type', content: isHome ? 'website' : 'article' }],
+      ['meta', { property: 'og:image', content: ogImage }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { property: 'og:image:alt', content: `${SITE_NAME}：天津工业大学非官方校园知识库` }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['meta', { name: 'twitter:title', content: title }],
+      ['meta', { name: 'twitter:description', content: description }],
+      ['meta', { name: 'twitter:image', content: ogImage }]
     ]
+
+    if (Array.isArray(fm.tags) && fm.tags.length) {
+      tags.push(['meta', { name: 'keywords', content: [...fm.tags, '天津工业大学', '新生入学'].join(',') }])
+    }
+    if (!isHome && fm.updated) {
+      tags.push(['meta', { property: 'article:modified_time', content: String(fm.updated) }])
+    }
     if (pageUrl) {
       tags.push(['link', { rel: 'canonical', href: pageUrl }])
       tags.push(['meta', { property: 'og:url', content: pageUrl }])
     }
+
+    // 结构化数据：首页给站点级信息，内页给文章 + 面包屑
+    const publisher = {
+      '@type': 'Organization',
+      name: SITE_NAME,
+      logo: { '@type': 'ImageObject', url: `${origin || BASE}logo.png` }
+    }
+    const faq = [
+      {
+        q: '天津工业大学新生报到需要带哪些证件？',
+        a: '录取通知书、身份证原件及复印件、近期一寸免冠照若干、户口迁移证（自愿）、党团关系材料、纸质档案（保持密封）、缴费凭证。详见站内「报到流程」页。'
+      },
+      {
+        q: '宿舍限电功率是多少？',
+        a: '每间宿舍合计 800W，单个插口 300W；电热类器具（电煮锅、电水壶、电热毯）一律禁止，微波炉与公用吹风机在一楼。'
+      },
+      {
+        q: '快递在哪里取？',
+        a: '邮政在东苑第一食堂后；其余快递集中在望星运动场西侧的菜鸟驿站，取件需要取件码。'
+      },
+      {
+        q: '阳光跑（闪动校园）要跑多少？',
+        a: '男生每次 2—3 公里、学期 80 公里；女生每次 1.5—2.5 公里、学期 60 公里；每公里不超过 10 分钟，每天最多 1 次，每周 3—7 次。'
+      },
+      {
+        q: '校园一卡通怎么充值和补办？',
+        a: '充值可用企业微信「校园一卡通」、支付宝「校园派」或圈存机；丢失可在东苑一食堂工商银行旁自助补卡，补卡费从卡内扣除，需提前充值约 20 元。'
+      }
+    ]
+    const jsonld = isHome
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: SITE_NAME,
+          alternateName: '天津工业大学非官方校园知识库',
+          description: SITE_DESC,
+          inLanguage: 'zh-CN',
+          ...(origin
+            ? {
+                url: origin,
+                potentialAction: {
+                  '@type': 'SearchAction',
+                  target: `${origin}?q={search_term_string}`,
+                  'query-input': 'required name=search_term_string'
+                }
+              }
+            : {}),
+          publisher
+        }
+      : {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: fm.title || pageData.title || SITE_NAME,
+          description,
+          inLanguage: 'zh-CN',
+          ...(fm.updated ? { datePublished: String(fm.updated), dateModified: String(fm.updated) } : {}),
+          ...(pageUrl ? { mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl } } : {}),
+          author: { '@type': 'Organization', name: `${SITE_NAME} 贡献者` },
+          publisher,
+          isAccessibleForFree: true
+        }
+
+    const breadcrumb = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: '首页', ...(origin ? { item: origin } : {}) },
+        ...(seg.length > 1 && SECTION[seg[0]]
+          ? [{ '@type': 'ListItem', position: 2, name: SECTION[seg[0]] }]
+          : []),
+        ...(isHome
+          ? []
+          : [{ '@type': 'ListItem', position: seg.length > 1 ? 3 : 2, name: fm.title || pageData.title || '' }])
+      ]
+    }
+
+    tags.push(['script', { type: 'application/ld+json' }, JSON.stringify(jsonld)])
+    if (!isHome) tags.push(['script', { type: 'application/ld+json' }, JSON.stringify(breadcrumb)])
+
+    // 首页额外输出 FAQPage，让搜索引擎直接展示常见问题
+    if (isHome) {
+      const faqLd = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a }
+        }))
+      }
+      tags.push(['script', { type: 'application/ld+json' }, JSON.stringify(faqLd)])
+    }
+
     return tags
   },
 

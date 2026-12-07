@@ -12,6 +12,13 @@ verified: true
 
 ## 2026-12
 
+### 12-08 · README 改为介绍页 + 部署统一为 GitHub Pages
+
+- **README** 重写为介绍页：去掉本地运行、构建命令、部署步骤等与构建相关的内容，改为「这里能查到什么 / 最常被搜到的问题 / 内容来源与可信度 / 站内直达 / 参与 / 许可」，关键词自然覆盖报到、宿舍限电、一卡通、快递、阳光跑、绩点、转专业等长尾词。
+- **部署** 统一为 **GitHub Pages**（仓库已内置 Actions 工作流）：新增仓库根目录 `DEPLOY.md`（环境变量、base 规则、自定义域名、常见问题），config 注释里的 EdgeOne 改为通用静态托管。
+- **SEO 增强**：新增 `scripts/postbuild.mjs`（`npm run build` 自动执行），按产物里真实存在的页面生成 `sitemap.xml`（119 页）并在 `robots.txt` 声明 Sitemap；新增 `site.webmanifest`（PWA 名称与图标）并在 head 引用；首页额外输出 **FAQPage 结构化数据**（报到证件、宿舍限电、快递位置、阳光跑里程、一卡通充值 5 问），利于搜索结果直接展示。
+- **一致性修正**：贡献指南里的 `pnpm` 改为 `npm ci / npm run dev / npm run build`；`.gitignore` 清理临时产物规则。
+
 ### 12-07 · 细节修正与学习通页重做
 
 - **快递**：全站统一把"近邻宝"改为**菜鸟驿站**（Express、宿舍、通行、更新的日志）。

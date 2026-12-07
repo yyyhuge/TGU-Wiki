@@ -1,107 +1,53 @@
-# 天工百科 · TGU-wiki
+# 天工 Wiki｜天津工业大学非官方校园知识库
 
-天津工业大学**非官方**校园知识库，VitePress 构建的纯静态站点，零服务器、零数据库成本。
+给天津工业大学新生和在校生的一份**能直接照着做**的校园说明书：报到要带什么、宿舍什么规矩、课怎么选、钱怎么缴、快递在哪取、阳光跑要跑多少、综测怎么算、转专业要什么条件——把散落在官网通知、学生手册、迎新资料和学长经验里的答案，整理成一处可搜索、可核对的在线知识库。
 
-> 本站与学生无关的任何官方机构无隶属关系，内容仅供参考，一切以学校官方发布为准。
+> 本站与学校及任何官方机构**无隶属关系**，内容仅供参考；一切以学校官方发布为准。
 
-## 本地运行
+## 这里能查到什么
 
-```bash
-npm ci                    # 按 lockfile 安装，和 CI 一致
-npm run dev               # http://localhost:5173
-npm run check             # 校验 frontmatter（缺字段/日期非法/来源缺失直接失败）
-npm run test              # 单测：frontmatter 解析器 + 绩点公式
-npm run verify            # check + test + build，提交前跑这个
-npm run build             # 产物在 docs/.vitepress/dist
-```
-
-要求 Node ≥ 20，推荐 22 LTS（见 `.nvmrc`）。
-
-::: tip 部署相关的环境变量
-`VITEPRESS_BASE`（子路径，如 `/tiangong-wiki/`）、`VITEPRESS_SITE_URL`（正式域名，用于 sitemap 与 canonical）、`VITEPRESS_REPO`（编辑链接用的仓库）。
-base 只有这一处来源——**不要再改 config 里的常量，也不要传 `--base`**，否则 `head` 里的 favicon/图标会和资源前缀对不上。
-:::
-
-## 目录约定
-
-```
-docs/
-├─ .vitepress/config.mts   导航、侧栏、搜索、SEO、robots
-├─ .vitepress/theme/       主题扩展（PageMeta）、品牌色、GPA 计算器
-├─ public/                 图片、logo、robots.txt
-├─ guide/                  入学 · 新生
-├─ life/                   校园生活
-├─ study/                  学业
-├─ growth/                 成长（社团、实践、竞赛、资助）
-├─ about/                  关于本站、常用电话与网址
-├─ handbook/               学生手册全文（脚本生成，35 篇）
-├─ reference/              共建表格原文归档（不手动编辑）
-└─ index.md                首页
-```
-
-- 文件名一律**英文小写短横线**：`anti-fraud.md`
-- 每个内容页必须带 `title` / `description` / `updated` / `source`；`verified` 用布尔值
-- 写完跑 `npm run verify`，死链会直接让构建失败
-- `reference/` 由 `scripts/import-sheet.py` 从腾讯表格生成（正文 + 原表图片 + 原链接），别手改：
-
-```bash
-python3 scripts/import-sheet.py \
-  --skill-dir "<腾讯文档 skill 目录>" --file-id <表格 ID>
-```
-
-  图片会压成 WebP 落到 `docs/public/img/reference/<子表>/`；脚本只跳过导览页、子表标题行和装饰横幅。
-- `handbook/` 由 `scripts/import-handbook.py --docx <手册.docx>` 生成（按篇拆分、表格转 Markdown）；换新版手册直接重跑。
-- `guide/admission-guide.md` 由 `scripts/import-admission-guide.py --pdf <报考指南.pdf>` 生成（逐页抽图 + 原文件下载）。
-- 原文件（docx/pdf）放 `docs/public/files/`，页面上用 `/files/xxx` 链接；这类链接已加入 `ignoreDeadLinks`。
-
-## 部署
-
-| 目标 | 方式 |
+| 栏目 | 回答的问题 |
 |---|---|
-| **EdgeOne Pages**（主，国内） | 控制台导入 GitHub 仓库 → 构建命令 `npm run build` → 输出目录 `docs/.vitepress/dist` |
-| **GitHub Pages**（备） | 仓库 Settings → Pages → Source 选 GitHub Actions，推 main 自动部署 |
+| **入学** | 报到流程与时间、必带证件与物品清单、缴费方式与绿色通道、户口与档案、党团关系转接、军训安排、宿舍入住与限电、到校交通、防诈骗 |
+| **校园生活** | 食堂与外卖、快递与菜鸟驿站、校园一卡通、图书馆与自习室、体育场馆与阳光跑（闪动校园）、校医院与医保、底商网点、常用软件与账号密码 |
+| **学业** | 学院与专业介绍、培养方案与课程结构、选课系统使用、学分绩点换算、考试补考重修、学籍异动、转专业与辅修、纪律处分、奖助学金与综测 |
+| **成长** | 学生组织与社团名录、校园特色活动、实践与大创、学科竞赛清单、资助政策、就业与升学 |
+| **学生手册** | 35 篇规章制度原文，按办法拆分，可全文检索（学籍管理、考核与成绩、课外实践学分、资助、评优等） |
+| **资料库** | 共建表格 28 个子表的逐条原文归档，含原表图片与链接；附内容覆盖率报告 |
 
-GitHub Pages 由 workflow 自动注入 `VITEPRESS_BASE`（仓库名不是 `*.github.io` 时自动加 `/<repo>/`），不需要手改配置。EdgeOne 部署在根域名时留空即可；若也走子路径，在控制台里把 `VITEPRESS_BASE` 设为同一个值。
+## 最常被搜到的问题
 
+- 天津工业大学新生报到流程与时间、报到要带哪些证件
+- 宿舍床位尺寸（0.9m × 1.9m）、限电功率（每间 800W、单插口 300W）、洗衣机与洗澡怎么用
+- 校园一卡通怎么充值、挂失、补办，初始密码是多少
+- 快递在哪里取（菜鸟驿站、邮政、京东、顺丰）、收件地址怎么写
+- 阳光跑（闪动校园）男女里程要求、配速限制、分数核算表
+- 图书馆开馆时间、借阅规则、座位预约、二/三/四层平面图
+- 选课怎么操作、绩点怎么算、考试与补考重修规定
+- 转专业条件与时间线、辅修、综测与德育评价构成
+- 学费住宿费标准、缴费入口、助学贷款与绿色通道
+- 校内常用 App 与账号（企业微信、学习通、U 净、菜鸟驿站、志愿汇等）
 
-## 内容规范
+## 内容从哪来、可信到什么程度
 
-见 `/about/style-guide`。三条硬规则：
+- **一手来源优先**：学校官网与各部门公示（教务处、图书馆、场馆中心、后勤、财务处、招办）、学生手册原文、官方迎新资料。
+- **在校生共建**：腾讯文档《天津工业大学 2026 新生攻略》28 个子表，逐条归档在「资料库」，正文页同步附「原表条目照录」。
+- **每页标注来源与核实日期**；尚未核实的内容明确写「待核实」，不与官方口径混排。
+- **冲突处理原则**：官方文件 > 共建表格 > 学长经验；冲突处会在页内注明取舍理由。
 
-1. 只写可验证的事实，不写人身评价；
-2. 政策类必须有来源和日期；
-3. 不贴含个人信息的截图。
+## 站内直达
 
-## 编辑后台（Pages CMS）
+- [首页与站内搜索](docs/index.md)
+- [新生入学全流程](docs/guide/checkin.md) ｜ [宿舍与入住](docs/guide/dorm.md) ｜ [缴费与绿色通道](docs/guide/payment.md)
+- [食堂与外卖](docs/life/canteen.md) ｜ [快递与驿站](docs/life/express.md) ｜ [图书馆与自习](docs/life/library.md) ｜ [阳光跑](docs/life/running.md) ｜ [常用软件与账号](docs/life/apps.md)
+- [选课与培养方案](docs/study/course.md) ｜ [学分绩点](docs/study/gpa.md) ｜ [考试·补考·重修](docs/study/exam.md) ｜ [转专业](docs/study/transfer.md)
+- [学生手册全文目录](docs/handbook/index.md) ｜ [2025 级新生入学手册全文](docs/guide/enrollment-handbook.md)
+- [资料库归档](docs/reference/index.md) ｜ [内容覆盖率报告](docs/reference/coverage.md)
 
-让不会 Git 的同学也能改内容，零成本、零后端。
+## 参与共建
 
-1. 打开 <https://app.pagescms.org>，用 GitHub 登录；
-2. 安装 GitHub App 到本仓库（只授权这一个仓库）；
-3. 选择仓库与分支（`main`），Pages CMS 会读取根目录的 `.pages.yml`；
-4. 之后编辑者登录就能看到「入学 / 校园生活 / 学业 / 关于本站」四个栏目。
-
-配置要点：
-
-| 配置 | 值 | 说明 |
-|---|---|---|
-| `media.input` | `docs/public/img` | 图片上传落盘位置 |
-| `media.output` | `/img` | 正文里引用的 URL 前缀 |
-| `format` | `yaml-frontmatter` | 与现有页面一致 |
-| 正文字段 | `type: text` | **刻意不用富文本**，避免表格与 `:::` 提示块被改坏 |
-
-## 品牌资产
-
-| 资产 | 文件 | 说明 |
-|---|---|---|
-| 圆形校标（浅色） | `docs/public/logo.png` | 256×256，原稿线稿，白底转透明，导航栏 32px |
-| 圆形校标（深色） | `docs/public/logo-badge.png` | 紫底白图版本，深色模式自动切换 |
-| 站点图标 | `favicon.png` / `apple-touch-icon.png` | 白圆底 + 原稿，深色标签栏也能看清 |
-| 主色 | `#74256A` | 天工紫，PANTONE 512C，见 `theme/custom.css` |
-
-> 校标版权归天津工业大学所有，本站仅作标识使用，不代表官方授权。`config.mts` 里的 `themeConfig.logo` 支持 `{ light, dark }` 两套图，深色模式会把紫色线稿换成紫底白图，否则在深色背景上对比度不够。
-> 若要换回中性标识，把 `logo` 指到自己的图形即可。
+发现错漏、想补一段经验、想认领某个栏目，都欢迎提 Issue 或 PR。写作约定与生成脚本用法见 [贡献指南](docs/about/contributing.md)；站点如何上线见 [部署说明](DEPLOY.md)。
 
 ## 许可
 
-内容 CC BY-NC-SA 4.0；站点代码 MIT。
+内容以 **CC BY-NC-SA 4.0** 发布，站点代码以 **MIT** 发布。转载请注明来源并保持相同方式共享。

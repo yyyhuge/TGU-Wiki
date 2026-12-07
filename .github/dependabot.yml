@@ -1,10 +1,3 @@
-# Dependabot 配置
-# 设计意图：
-#   1) Actions 的更新合并成「一个」PR，避免一次冒出五六个 PR 淹没审核；
-#   2) 依赖升级只走 PR，绝不自动合并——线上是自动部署的，合并即上线；
-#   3) 主版本（major）单独看，CI 绿了再合。
-# 注意：deploy.yml 里的 Action 已固定到 commit SHA（防标签被重指），
-#       Dependabot 会同时更新 SHA 与行尾的 `# vX` 注释，合并不必手工改 SHA。
 version: 2
 updates:
   - package-ecosystem: npm
@@ -27,11 +20,5 @@ updates:
     directory: /
     schedule:
       interval: monthly
-    open-pull-requests-limit: 1
     commit-message:
       prefix: chore(ci)
-    groups:
-      # 五个 Action 合成一个 PR：一次审核、一次回滚
-      github-actions:
-        patterns:
-          - "*"

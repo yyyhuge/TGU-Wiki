@@ -7,11 +7,11 @@
 # 新增栏目时必须同时在这里加 collection，否则该栏目在后台不可编辑。
 # reference/ 是表格原文归档，不开放后台编辑，避免误改原始资料。
 #
-# 注意 media.output 是 URL 前缀：本站部署在子路径 /TGU-wiki/，
-# 因此必须带上仓库名前缀，否则后台插入的图片会 404。
+# 注意 media.output 是 URL 前缀：本仓库部署在 /TGU-wiki/ 子路径，
+# 所以必须是 /TGU-Wiki/img，否则后台插入的图片会 404。
 media:
   input: docs/public/img
-  output: /TGU-wiki/img
+  output: /TGU-Wiki/img
 
 content:
   - name: guide
