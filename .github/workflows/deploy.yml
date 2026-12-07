@@ -26,7 +26,7 @@ jobs:
         with:
           fetch-depth: 0 # lastUpdated 需要完整 Git 历史
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
