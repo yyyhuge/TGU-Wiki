@@ -1,0 +1,11 @@
+node_modules
+dist
+docs/.vitepress/dist
+docs/.vitepress/cache
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
+# 本地构建产物与脚本临时目录
+docs/.vitepress/.temp
+.tmp-*

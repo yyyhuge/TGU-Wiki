@@ -1,0 +1,298 @@
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { defineConfig } from 'vitepress'
+
+/**
+ * 单一部署来源：base 只从环境变量读取，CI 与本地保持一致。
+ *   VITEPRESS_BASE=/tiangong-wiki/   → GitHub Pages 项目站点
+ *   VITEPRESS_BASE 留空              → 根域名（EdgeOne Pages / 自定义域名）
+ * 不要再改这里的常量，也不要在命令行传 --base（否则 head 与资源前缀会不一致）。
+ */
+const normalizeBase = (raw?: string) => {
+  if (!raw || raw === '/') return '/'
+  const withSlash = raw.startsWith('/') ? raw : `/${raw}`
+  return withSlash.endsWith('/') ? withSlash : `${withSlash}/`
+}
+
+const BASE = normalizeBase(process.env.VITEPRESS_BASE)
+const SITE_URL = (process.env.VITEPRESS_SITE_URL ?? '').replace(/\/+$/, '')
+const REPO = process.env.VITEPRESS_REPO ?? 'yyyhuge/tiangong-wiki'
+const SITE_NAME = '天工百科 · TGU-wiki'
+const SITE_DESC =
+  '天津工业大学非官方校园知识库：新生报到、校园生活、选课绩点与成长路径'
+
+/** 站点根地址（含 base），用于 canonical / og:url */
+const origin = SITE_URL ? `${SITE_URL}${BASE}` : ''
+
+/**
+ * 学生手册是脚本生成的 35 个页面，侧栏按文件名序号读取，
+ * 标题取各页 frontmatter 的 title，避免手写一份会过期的清单。
+ */
+const handbookSidebar = () => {
+  const dir = join(process.cwd(), 'docs', 'handbook')
+  try {
+    const items = readdirSync(dir)
+      .filter((f) => f.endsWith('.md') && f !== 'index.md')
+      .sort()
+      .map((f) => {
+        const raw = readFileSync(join(dir, f), 'utf8')
+        const m = raw.match(/^title:\s*(.+)$/m)
+        const title = m ? m[1].trim() : f.replace(/\.md$/, '')
+        return { text: title, link: `/handbook/${f.replace(/\.md$/, '')}` }
+      })
+    return [{ text: '学生手册（2026）', items: [{ text: '全文目录', link: '/handbook/' }, ...items] }]
+  } catch {
+    return []
+  }
+}
+
+export default defineConfig({
+  lang: 'zh-CN',
+  title: SITE_NAME,
+  description: SITE_DESC,
+  base: BASE,
+  lastUpdated: true,
+  // public/files 下是 docx/pdf 等原文件下载，不是站点页面，不参与死链检查
+  ignoreDeadLinks: [/^\/files\//],
+
+  // 只有配置了正式域名才生成 sitemap，避免产出指向 localhost 的死链
+  ...(SITE_URL ? { sitemap: { hostname: SITE_URL } } : {}),
+
+  head: [
+    // 注意：base 已在上面统一，这里必须用 BASE 拼，不能写死 '/'
+    ['link', { rel: 'icon', type: 'image/png', href: `${BASE}favicon.png` }],
+    ['link', { rel: 'apple-touch-icon', href: `${BASE}apple-touch-icon.png` }],
+    ['meta', { name: 'theme-color', content: '#74256a' }],
+    ['meta', { name: 'format-detection', content: 'telephone=no' }],
+    ['meta', { name: 'author', content: '天工百科 TGU-wiki 贡献者' }],
+    ['meta', { property: 'og:site_name', content: SITE_NAME }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:locale', content: 'zh_CN' }],
+    ['meta', { name: 'twitter:card', content: 'summary' }]
+  ],
+
+  /**
+   * 按页生成 canonical / og:title / og:description / og:url。
+   * 页面级 description 优先，缺省回落到站点描述。
+   */
+  transformHead({ pageData }) {
+    const title = pageData.frontmatter.title
+      ? `${pageData.frontmatter.title} | ${SITE_NAME}`
+      : pageData.title || SITE_NAME
+    const description =
+      (pageData.frontmatter.description as string) || SITE_DESC
+
+    const rel = pageData.relativePath
+      .replace(/\.md$/, '')
+      .replace(/(^|\/)index$/, '$1')
+    const pageUrl = origin ? `${origin}${rel}`.replace(/\/+$/, '/') : ''
+
+    const tags: [string, Record<string, string>][] = [
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }]
+    ]
+    if (pageUrl) {
+      tags.push(['link', { rel: 'canonical', href: pageUrl }])
+      tags.push(['meta', { property: 'og:url', content: pageUrl }])
+    }
+    return tags
+  },
+
+  /**
+   * robots.txt 里声明 sitemap 需要绝对域名；未配置域名时不写这行，
+   * 避免指向不存在的地址。文件落在 dist 根目录。
+   */
+  buildEnd(siteConfig) {
+    if (!SITE_URL) return
+    const body = `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}${BASE}sitemap.xml\n`
+    writeFileSync(join(siteConfig.outDir, 'robots.txt'), body, 'utf8')
+  },
+
+  themeConfig: {
+    logo: { light: '/logo.png', dark: '/logo-badge.png', alt: '天津工业大学校标' },
+    siteTitle: SITE_NAME,
+
+    nav: [
+      { text: '入学', link: '/guide/checkin', activeMatch: '/guide/' },
+      { text: '生活', link: '/life/canteen', activeMatch: '/life/' },
+      { text: '学业', link: '/study/course', activeMatch: '/study/' },
+      { text: '成长', link: '/growth/clubs', activeMatch: '/growth/' },
+      { text: '手册', link: '/handbook/', activeMatch: '/handbook/' },
+      { text: '资料库', link: '/reference/', activeMatch: '/reference/' },
+      { text: '常用信息', link: '/about/links', activeMatch: '/about/links' },
+      {
+        text: '参与',
+        items: [
+          { text: '贡献指南', link: '/about/contributing' },
+          { text: '写作规范', link: '/about/style-guide' },
+          { text: '免责声明', link: '/about/disclaimer' },
+          { text: '更新日志', link: '/about/changelog' }
+        ]
+      }
+    ],
+
+    sidebar: {
+      '/guide/': [
+        {
+          text: '入学 · 新生',
+          items: [
+            { text: '报到流程与材料', link: '/guide/checkin' },
+            { text: '到校交通', link: '/guide/transport' },
+            { text: '宿舍与入住', link: '/guide/dorm' },
+            { text: '缴费与绿色通道', link: '/guide/payment' },
+            { text: '行李与物品清单', link: '/guide/packing' },
+            { text: '校历与时间节点', link: '/guide/calendar' },
+            { text: '招生与就业入口', link: '/guide/admission' },
+            { text: '2026 报考指南（原版）', link: '/guide/admission-guide' },
+            { text: '2025 入学手册（全文）', link: '/guide/enrollment-handbook' },
+            { text: '新生防骗清单', link: '/guide/anti-fraud' },
+          ]
+        },
+        {
+          text: '延伸阅读',
+          collapsed: true,
+          items: [{ text: '心理健康与求助', link: '/guide/mental-health' }]
+        }
+      ],
+      '/life/': [
+        {
+          text: '校园生活',
+          items: [
+            { text: '食堂', link: '/life/canteen' },
+            { text: '快递与驿站', link: '/life/express' },
+            { text: '校园一卡通', link: '/life/card' },
+            { text: '图书馆与自习', link: '/life/library' },
+            { text: '自习与空教室', link: '/life/self-study' },
+            { text: '体育场馆', link: '/life/sports' },
+            { text: '阳光跑（闪动校园）', link: '/life/running' },
+            { text: '医疗与医保', link: '/life/health' },
+            { text: '底商与服务网点', link: '/life/shops' },
+            { text: '常用软件与账号', link: '/life/apps' },
+          ]
+        },
+        {
+          text: '延伸阅读',
+          collapsed: true,
+          items: [{ text: '心理健康与求助', link: '/guide/mental-health' }]
+        }
+      ],
+      '/study/': [
+        {
+          text: '学业',
+          items: [
+            { text: '学院与专业', link: '/study/colleges' },
+            { text: '培养方案与课程结构', link: '/study/programs' },
+            { text: '选课与培养方案', link: '/study/course' },
+            { text: '选课系统使用攻略', link: '/study/selection-guide' },
+            { text: '超星泛雅 / 学习通', link: '/study/chaoxing' },
+            { text: '学分绩与绩点', link: '/study/gpa' },
+            { text: '考试 · 补考 · 重修', link: '/study/exam' },
+            { text: '学籍与异动', link: '/study/status' },
+            { text: '转专业与辅修', link: '/study/transfer' },
+            { text: '转专业接收名额', link: '/study/transfer-quota' },
+            { text: '纪律与处分', link: '/study/discipline' },
+            { text: '奖助学金与综测', link: '/study/scholarship' },
+            { text: '综测与德育评价', link: '/study/evaluation' },
+            { text: '学生荣誉体系', link: '/study/honors' },
+            { text: '学科竞赛目录', link: '/study/competitions' }
+          ]
+        },
+        {
+          text: '延伸阅读',
+          collapsed: true,
+          items: [{ text: '学生手册速查', link: '/about/handbook' }]
+        }
+      ],
+      '/growth/': [
+        {
+          text: '成长',
+          items: [
+            { text: '学生组织与社团', link: '/growth/clubs' },
+            { text: '注册社团名录', link: '/growth/clubs-directory' },
+            { text: '校园特色活动', link: '/growth/activities' },
+            { text: '特色培养项目', link: '/growth/honors-programs' },
+            { text: '实践与竞赛', link: '/growth/practice' },
+            { text: '三下乡社会实践', link: '/growth/practice#一、暑期-三下乡-社会实践' },
+            { text: '大学生创新创业训练计划', link: '/growth/practice#二、大学生创新创业训练计划-大创' },
+            { text: '中国国际大学生创新大赛', link: '/growth/practice#三、中国国际大学生创新大赛' },
+            { text: '资助与助学', link: '/growth/aid' },
+            { text: '就业与升学', link: '/growth/employment' }
+          ]
+        },
+        {
+          text: '延伸阅读',
+          collapsed: true,
+          items: [{ text: '奖助学金与综测', link: '/study/scholarship' }]
+        }
+      ],
+      '/about/': [
+        {
+          text: '关于本站',
+          items: [
+            { text: '常用网址与电话', link: '/about/links' },
+            { text: '师生服务中心', link: '/about/service-center' },
+            { text: '常用公众号', link: '/about/wechat-accounts' },
+            { text: '免责声明', link: '/about/disclaimer' },
+            { text: '贡献指南', link: '/about/contributing' },
+            { text: '写作规范', link: '/about/style-guide' },
+            { text: '更新日志', link: '/about/changelog' }
+          ]
+        }
+      ],
+      '/reference/': [
+        {
+          text: '资料归档',
+          items: [
+            { text: '归档说明', link: '/reference/' },
+            { text: '内容覆盖率报告', link: '/reference/coverage' },
+            { text: '原表浮图说明', link: '/reference/floats' }
+          ]
+        }
+      ],
+      '/handbook/': handbookSidebar()
+    },
+
+    search: {
+      provider: 'local',
+      options: {
+        locales: {
+          root: {
+            translations: {
+              button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
+              modal: {
+                displayDetails: '显示详细列表',
+                resetButtonTitle: '清除查询',
+                backButtonTitle: '关闭搜索',
+                noResultsText: '没有找到相关内容',
+                footer: {
+                  selectText: '选择',
+                  navigateText: '切换',
+                  closeText: '关闭'
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    outline: { level: [2, 3], label: '本页目录' },
+    docFooter: { prev: '上一篇', next: '下一篇' },
+    lastUpdated: { text: '最后更新于' },
+    darkModeSwitchLabel: '外观',
+    returnToTopLabel: '回到顶部',
+    sidebarMenuLabel: '目录',
+
+    // 仓库地址固定，编辑链接靠它
+    editLink: {
+      pattern: `https://github.com/${REPO}/edit/main/docs/:path`,
+      text: '在 GitHub 上编辑此页'
+    },
+
+    footer: {
+      message:
+        '本站为<strong>非官方</strong>学生共建知识库，内容仅供参考；一切以学校官方发布为准。',
+      copyright: '内容采用 CC BY-NC-SA 4.0 协议共享'
+    }
+  }
+})

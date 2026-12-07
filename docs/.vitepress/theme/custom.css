@@ -1,0 +1,144 @@
+/**
+ * 天工紫：PANTONE 512C / C67 M99 Y33 K0 / R116 G37 B106 / #74256A
+ * 依据《关于启用学校新的校名英文译名、网站域名、校色、校标、校旗的通知》（津工大[2019]218号）
+ */
+:root {
+  --tg-purple: #74256a;
+  --tg-purple-light: #8a2c7e;
+  --tg-purple-pale: #b06aa5;
+
+  --vp-c-brand-1: #74256a;
+  --vp-c-brand-2: #8a2c7e;
+  --vp-c-brand-3: #74256a;
+  --vp-c-brand-soft: rgba(116, 37, 106, 0.14);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #74256a 25%, #b06aa5);
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    rgba(116, 37, 106, 0.28) 40%,
+    rgba(176, 106, 165, 0.28)
+  );
+  --vp-home-hero-image-filter: blur(48px);
+}
+
+.dark {
+  --vp-c-brand-1: #c98bbf;
+  --vp-c-brand-2: #d9a0d0;
+  --vp-c-brand-3: #8b2e7f;
+  --vp-c-brand-soft: rgba(201, 139, 191, 0.16);
+}
+
+/* 导航栏校标：默认主题 .VPImage 带 margin-bottom:20px，会把 logo 顶出导航栏，必须清零。
+   线稿版在 26px 以下会糊，统一提到 32px 保证圆环与盾牌可辨。 */
+.VPNavBarTitle .title .logo,
+.VPNavBarTitle .logo.VPImage {
+  width: 32px;
+  height: 32px;
+  margin: 0 10px 0 0;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* 首页大标题：默认 56px 会把"天津工业大学校园知识库"挤断成两行，压到 46px 保持单行 */
+@media (min-width: 960px) {
+  .VPHero .text {
+    max-width: none;
+    font-size: 46px;
+    line-height: 1.16;
+  }
+}
+
+/* 表格在手机端横向滚动，避免撑破版心 */
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* 侧栏当前页用天工紫的浅底，强化位置感 */
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: var(--vp-c-brand-1);
+}
+
+/* 过期提醒横幅（配合 frontmatter 的 updated 使用） */
+.stale-banner {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid #e6a23c;
+  background: rgba(230, 162, 60, 0.12);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* 图片墙：App 图标、二维码、示意图的紧凑排布 */
+.icon-grid,
+.qr-grid,
+.figure-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 16px 0 8px;
+}
+
+.icon-grid img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+  padding: 6px;
+}
+
+.qr-grid img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+  padding: 6px;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.figure-grid img {
+  max-width: 320px;
+  border-radius: 8px;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.figure-grid img.wide {
+  max-width: 100%;
+}
+
+@media (max-width: 640px) {
+  .icon-grid img { width: 60px; height: 60px; }
+  .qr-grid img { width: 120px; height: 120px; }
+  .figure-grid img { max-width: 100%; }
+}
+
+/* 表格里的 App 图标 */
+.app-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  vertical-align: middle;
+  object-fit: contain;
+  background: var(--vp-c-bg-soft);
+}
+
+/* 流程图解：单张手机截屏 */
+.step-shot {
+  max-width: 240px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-divider);
+  display: block;
+  margin: 8px 0 4px;
+}
+
+/* 防止任何图片被拉伸：统一保持原始比例 */
+.vp-doc img,
+.figure-grid img,
+.vp-doc .step-shot {
+  height: auto;
+  object-fit: contain;
+}

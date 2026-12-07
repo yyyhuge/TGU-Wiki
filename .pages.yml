@@ -1,0 +1,210 @@
+# Pages CMS 配置（https://app.pagescms.org）
+# 作用：让不会 Git 的同学在网页表单里改内容，保存后自动提交到仓库并触发部署。
+# 说明：正文使用纯 Markdown 文本框（type: text），刻意不用富文本编辑器，
+#      因为本站大量使用表格与 ::: 提示块，富文本容易把格式改坏。
+#
+# 五个栏目与站点导航一一对应（guide / life / study / growth / about），
+# 新增栏目时必须同时在这里加 collection，否则该栏目在后台不可编辑。
+# reference/ 是表格原文归档，不开放后台编辑，避免误改原始资料。
+#
+# 注意 media.output 是 URL 前缀：本站部署在子路径 /TGU-wiki/，
+# 因此必须带上仓库名前缀，否则后台插入的图片会 404。
+media:
+  input: docs/public/img
+  output: /TGU-wiki/img
+
+content:
+  - name: guide
+    label: 入学 · 新生
+    type: collection
+    path: docs/guide
+    format: yaml-frontmatter
+    view:
+      primary: title
+      sort: updated
+      order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: description
+        label: 摘要（搜索结果与分享卡片里显示）
+        type: text
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: appliesTo
+        label: 适用范围（如 2026级）
+        type: string
+      - name: updated
+        label: 最后核实日期
+        type: date
+        required: true
+      - name: verified
+        label: 已由板块编辑核实
+        type: boolean
+      - name: source
+        label: 信息来源（政策类必填）
+        type: string
+        list: true
+      - name: body
+        label: 正文（Markdown）
+        type: text
+
+  - name: life
+    label: 校园生活
+    type: collection
+    path: docs/life
+    format: yaml-frontmatter
+    view:
+      primary: title
+      sort: updated
+      order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: description
+        label: 摘要
+        type: text
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: appliesTo
+        label: 适用范围
+        type: string
+      - name: updated
+        label: 最后核实日期
+        type: date
+        required: true
+      - name: verified
+        label: 已由板块编辑核实
+        type: boolean
+      - name: source
+        label: 信息来源
+        type: string
+        list: true
+      - name: body
+        label: 正文（Markdown）
+        type: text
+
+  - name: study
+    label: 学业
+    type: collection
+    path: docs/study
+    format: yaml-frontmatter
+    view:
+      primary: title
+      sort: updated
+      order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: description
+        label: 摘要
+        type: text
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: appliesTo
+        label: 适用范围
+        type: string
+      - name: updated
+        label: 最后核实日期
+        type: date
+        required: true
+      - name: verified
+        label: 已由板块编辑核实
+        type: boolean
+      - name: source
+        label: 信息来源（政策类必填）
+        type: string
+        list: true
+      - name: body
+        label: 正文（Markdown）
+        type: text
+
+  - name: growth
+    label: 成长
+    type: collection
+    path: docs/growth
+    format: yaml-frontmatter
+    view:
+      primary: title
+      sort: updated
+      order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: description
+        label: 摘要
+        type: text
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: appliesTo
+        label: 适用范围
+        type: string
+      - name: updated
+        label: 最后核实日期
+        type: date
+        required: true
+      - name: verified
+        label: 已由板块编辑核实
+        type: boolean
+      - name: source
+        label: 信息来源（政策类必填）
+        type: string
+        list: true
+      - name: body
+        label: 正文（Markdown）
+        type: text
+
+  - name: about
+    label: 关于本站
+    type: collection
+    path: docs/about
+    format: yaml-frontmatter
+    view:
+      primary: title
+      sort: updated
+      order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: description
+        label: 摘要
+        type: text
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: appliesTo
+        label: 适用范围
+        type: string
+      - name: updated
+        label: 最后核实日期
+        type: date
+        required: true
+      - name: verified
+        label: 已由板块编辑核实
+        type: boolean
+      - name: source
+        label: 信息来源
+        type: string
+        list: true
+      - name: body
+        label: 正文（Markdown）
+        type: text

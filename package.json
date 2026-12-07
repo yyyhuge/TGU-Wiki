@@ -1,0 +1,19 @@
+{
+  "name": "tiangong-wiki",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "check": "node scripts/check-frontmatter.mjs",
+    "check:strict": "node scripts/check-frontmatter.mjs --strict",
+    "test": "node --test scripts/test-frontmatter.mjs scripts/test-gpa.mjs",
+    "verify": "npm run check && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
