@@ -20,5 +20,11 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # 五个 Action 升级合成一个 PR：一次审核、一次合并、不会一次冒出五条
+    open-pull-requests-limit: 1
+    groups:
+      github-actions:
+        patterns:
+          - "*"
     commit-message:
       prefix: chore(ci)

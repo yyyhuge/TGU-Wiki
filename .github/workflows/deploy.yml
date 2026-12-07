@@ -59,9 +59,13 @@ jobs:
           VITEPRESS_REPO: ${{ github.repository }}
         run: npm run build
 
+      # configure-pages 只服务于 Pages 发布，PR 阶段不该跑：
+      # 仓库尚未启用 Pages 时它会失败，让依赖升级 PR 一进来就红。
       - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
 
       - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
         with:
           path: docs/.vitepress/dist
 
