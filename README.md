@@ -1,4 +1,6 @@
-# 天工 Wiki｜天津工业大学非官方校园知识库
+# TGU Wiki（天工 Wiki）｜天津工业大学非官方校园知识库
+
+**线上站点：<https://yyyhuge.github.io/TGU-Wiki/>**
 
 给天津工业大学新生和在校生的一份**能直接照着做**的校园说明书：报到要带什么、宿舍什么规矩、课怎么选、钱怎么缴、快递在哪取、阳光跑要跑多少、综测怎么算、转专业要什么条件——把散落在官网通知、学生手册、迎新资料和学长经验里的答案，整理成一处可搜索、可核对的在线知识库。
 
@@ -13,7 +15,7 @@
 | **学业** | 学院与专业介绍、培养方案与课程结构、选课系统使用、学分绩点换算、考试补考重修、学籍异动、转专业与辅修、纪律处分、奖助学金与综测 |
 | **成长** | 学生组织与社团名录、校园特色活动、实践与大创、学科竞赛清单、资助政策、就业与升学 |
 | **学生手册** | 35 篇规章制度原文，按办法拆分，可全文检索（学籍管理、考核与成绩、课外实践学分、资助、评优等） |
-| **资料库** | 共建表格 28 个子表的逐条原文归档，含原表图片与链接；附内容覆盖率报告 |
+| **资料库** | 共建表格 28 个子表的逐条原文归档，含原表图片与链接 |
 
 ## 最常被搜到的问题
 
@@ -37,12 +39,14 @@
 
 ## 站内直达
 
-- [首页与站内搜索](docs/index.md)
-- [新生入学全流程](docs/guide/checkin.md) ｜ [宿舍与入住](docs/guide/dorm.md) ｜ [缴费与绿色通道](docs/guide/payment.md)
-- [食堂与外卖](docs/life/canteen.md) ｜ [快递与驿站](docs/life/express.md) ｜ [图书馆与自习](docs/life/library.md) ｜ [阳光跑](docs/life/running.md) ｜ [常用软件与账号](docs/life/apps.md)
-- [选课与培养方案](docs/study/course.md) ｜ [学分绩点](docs/study/gpa.md) ｜ [考试·补考·重修](docs/study/exam.md) ｜ [转专业](docs/study/transfer.md)
-- [学生手册全文目录](docs/handbook/index.md) ｜ [2025 级新生入学手册全文](docs/guide/enrollment-handbook.md)
-- [资料库归档](docs/reference/index.md) ｜ [内容覆盖率报告](docs/reference/coverage.md)
+以下链接均指向线上站点 <https://yyyhuge.github.io/TGU-Wiki/>，点开即读，无需在仓库里翻 Markdown。
+
+- [首页与站内搜索](https://yyyhuge.github.io/TGU-Wiki/)
+- [新生入学全流程](https://yyyhuge.github.io/TGU-Wiki/guide/checkin.html) ｜ [宿舍与入住](https://yyyhuge.github.io/TGU-Wiki/guide/dorm.html) ｜ [缴费与绿色通道](https://yyyhuge.github.io/TGU-Wiki/guide/payment.html)
+- [食堂与外卖](https://yyyhuge.github.io/TGU-Wiki/life/canteen.html) ｜ [快递与驿站](https://yyyhuge.github.io/TGU-Wiki/life/express.html) ｜ [图书馆与自习](https://yyyhuge.github.io/TGU-Wiki/life/library.html) ｜ [阳光跑](https://yyyhuge.github.io/TGU-Wiki/life/running.html) ｜ [常用软件与账号](https://yyyhuge.github.io/TGU-Wiki/life/apps.html)
+- [选课与培养方案](https://yyyhuge.github.io/TGU-Wiki/study/course.html) ｜ [学分绩点](https://yyyhuge.github.io/TGU-Wiki/study/gpa.html) ｜ [考试·补考·重修](https://yyyhuge.github.io/TGU-Wiki/study/exam.html) ｜ [转专业](https://yyyhuge.github.io/TGU-Wiki/study/transfer.html)
+- [学生手册全文目录](https://yyyhuge.github.io/TGU-Wiki/handbook/) ｜ [2025 级新生入学手册全文](https://yyyhuge.github.io/TGU-Wiki/guide/enrollment-handbook.html)
+- [资料库归档](https://yyyhuge.github.io/TGU-Wiki/reference/)
 
 ## 参与共建
 

@@ -2,8 +2,8 @@
 layout: home
 
 hero:
-  name: 天工 Wiki
-  text: 天津工业大学校园知识库
+  name: TGU Wiki
+  text: 天工 Wiki · 天津工业大学校园知识库
   tagline: 报到、吃住、选课、绩点、奖助 —— 一个页面找齐
   actions:
     - theme: brand

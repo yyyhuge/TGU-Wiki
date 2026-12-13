@@ -17,7 +17,9 @@ const normalizeBase = (raw?: string) => {
 const BASE = normalizeBase(process.env.VITEPRESS_BASE)
 const SITE_URL = (process.env.VITEPRESS_SITE_URL ?? '').replace(/\/+$/, '')
 const REPO = process.env.VITEPRESS_REPO ?? 'yyyhuge/TGU-Wiki'
-const SITE_NAME = '天工 Wiki'
+// 站点主品牌是 TGU Wiki（天工 Wiki 为中文名）：导航栏、页标题、og:site_name 统一用它
+const SITE_NAME = 'TGU Wiki'
+const SITE_NAME_CN = '天工 Wiki'
 const SITE_DESC =
   '天津工业大学非官方校园知识库：新生报到、校园生活、选课绩点与成长路径'
 
@@ -65,7 +67,7 @@ export default defineConfig({
     ['link', { rel: 'manifest', href: `${BASE}site.webmanifest` }],
     ['meta', { name: 'theme-color', content: '#74256a' }],
     ['meta', { name: 'format-detection', content: 'telephone=no' }],
-    ['meta', { name: 'author', content: '天工 Wiki 贡献者' }],
+    ['meta', { name: 'author', content: 'TGU Wiki 贡献者' }],
     ['meta', { property: 'og:site_name', content: SITE_NAME }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
@@ -108,7 +110,7 @@ export default defineConfig({
       ['meta', { property: 'og:image', content: ogImage }],
       ['meta', { property: 'og:image:width', content: '1200' }],
       ['meta', { property: 'og:image:height', content: '630' }],
-      ['meta', { property: 'og:image:alt', content: `${SITE_NAME}：天津工业大学非官方校园知识库` }],
+      ['meta', { property: 'og:image:alt', content: `${SITE_NAME}（${SITE_NAME_CN}）：天津工业大学非官方校园知识库` }],
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
       ['meta', { name: 'twitter:title', content: title }],
       ['meta', { name: 'twitter:description', content: description }],
@@ -159,7 +161,7 @@ export default defineConfig({
           '@context': 'https://schema.org',
           '@type': 'WebSite',
           name: SITE_NAME,
-          alternateName: '天津工业大学非官方校园知识库',
+          alternateName: `${SITE_NAME_CN}（天津工业大学非官方校园知识库）`,
           description: SITE_DESC,
           inLanguage: 'zh-CN',
           ...(origin
@@ -365,11 +367,7 @@ export default defineConfig({
       '/reference/': [
         {
           text: '资料归档',
-          items: [
-            { text: '归档说明', link: '/reference/' },
-            { text: '内容覆盖率报告', link: '/reference/coverage' },
-            { text: '原表浮图说明', link: '/reference/floats' }
-          ]
+          items: [{ text: '归档说明', link: '/reference/' }]
         }
       ],
       '/handbook/': handbookSidebar()
@@ -414,7 +412,7 @@ export default defineConfig({
 
     footer: {
       message:
-        '本站为<strong>非官方</strong>学生共建知识库，内容仅供参考；一切以学校官方发布为准。',
+        '<strong>TGU Wiki（天工 Wiki）</strong>：本站为<strong>非官方</strong>学生共建知识库，内容仅供参考；一切以学校官方发布为准。',
       copyright: '内容采用 CC BY-NC-SA 4.0 协议共享'
     }
   }
