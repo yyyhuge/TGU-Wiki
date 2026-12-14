@@ -44,6 +44,8 @@ verified: true
 
 ● 天津市大学软件学院的师生，只能刷天工大校园一卡通进出图书馆，无法使用人脸识别及一卡通认证码。
 
+<img class="src-shot" src="/img/sources/tushuguan-menjin/03.webp" alt="" loading="lazy">
+
 方式二：刷脸
 
 <img class="src-shot" src="/img/sources/tushuguan-menjin/04.webp" alt="" loading="lazy">
@@ -55,6 +57,8 @@ verified: true
 **温馨提示**
 
 若人脸识别无法通行、刷脸出现别人的信息，请读者尝试一卡通（或一卡通认证码）是否能够通行。如果一卡通（或一卡通认证码）可以通行，说明人脸库中的信息与当前采集的信息不匹配，请联系师生服务中心更新人脸库信息。
+
+<img class="src-shot" src="/img/sources/tushuguan-menjin/05.webp" alt="" loading="lazy">
 
 方式三：扫码
 
@@ -69,6 +73,8 @@ verified: true
 没有企业微信号的读者请用微信扫码依页面提示注册。账号为学生号/教工号，初始密码为tjgd+身份证后六位（没有+号）。若密码错误（或忘记密码），请与网信办信息应用科联系。
 
 <img class="src-shot" src="/img/sources/tushuguan-menjin/08.webp" alt="" loading="lazy">
+
+<img class="src-shot" src="/img/sources/tushuguan-menjin/09.webp" alt="" loading="lazy">
 
 **-END-**
 

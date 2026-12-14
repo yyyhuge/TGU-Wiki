@@ -42,6 +42,8 @@ verified: true
 
 <img class="src-shot" src="/img/sources/tushuguan-chaxunji/02.webp" alt="" loading="lazy">
 
+<img class="src-shot" src="/img/sources/tushuguan-chaxunji/03.webp" alt="" loading="lazy">
+
 **二、查询机如何使用？**
 
 第一步，打开查询机首页，右上角输入借阅证号码（R040学号/教工号），个人密码（默认密码为Tgu@身份证后六位）。
@@ -75,6 +77,8 @@ verified: true
 提示：点击“我的账号”，可以查看借出、借阅历史以及预约的详细情况。
 
 <img class="src-shot" src="/img/sources/tushuguan-chaxunji/11.webp" alt="" loading="lazy">
+
+<img class="src-shot" src="/img/sources/tushuguan-chaxunji/12.webp" alt="" loading="lazy">
 
 **-END-**
 
