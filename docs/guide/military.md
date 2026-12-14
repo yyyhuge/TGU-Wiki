@@ -139,3 +139,6 @@ verified: true
 - 原文链接：<https://mp.weixin.qq.com/s/2Zqmc736dgOMGVZK9kihDg>
 - 原文全文（含 37 张配图）：[2026级TGUer速看！军训最全指南请查收](/sources/junxun)
 :::
+
+## 相关页面
+

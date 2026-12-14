@@ -111,8 +111,6 @@ verified: true
 
 ![西苑食堂窗口实拍](/img/sources/meishi/11.webp)
 
-![西苑食堂窗口实拍](/img/sources/meishi/12.webp)
-
 **二楼 · 哥肥肠鸡**
 
 肥肠处理干净、只留软糯，鸡肉吸饱汤汁，重口但下饭。

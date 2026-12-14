@@ -16,15 +16,11 @@ verified: true
 本文为**原文照录**，文字与图片均取自天津工业大学就业服务平台，发布于 2018-06-22。原文链接：[https://mp.weixin.qq.com/s/3ylEhigLtD8k7VALUMXPEQ](https://mp.weixin.qq.com/s/3ylEhigLtD8k7VALUMXPEQ)
 :::
 
-<img class="src-shot" src="/img/sources/lixiao-zhinan/01.webp" alt="" loading="lazy">
-
 <img class="src-shot" src="/img/sources/lixiao-zhinan/02.webp" alt="" loading="lazy">
 
 <img class="src-shot" src="/img/sources/lixiao-zhinan/03.webp" alt="" loading="lazy">
 
 **“我们毕业了”**
-
-<img class="src-shot" src="/img/sources/lixiao-zhinan/04.webp" alt="" loading="lazy">
 
 我们走过了属于自己的四载
 
@@ -56,8 +52,6 @@ verified: true
 
 **就业部门及联系电话**
 
-<img class="src-shot" src="/img/sources/lixiao-zhinan/05.webp" alt="" loading="lazy">
-
 01
 
 **就业指导中心联系方式**
@@ -77,8 +71,6 @@ verified: true
 <img class="src-shot" src="/img/sources/lixiao-zhinan/06.webp" alt="" loading="lazy">
 
 **毕业派遣须知事项**
-
-<img class="src-shot" src="/img/sources/lixiao-zhinan/07.webp" alt="" loading="lazy">
 
 01
 
@@ -136,8 +128,6 @@ verified: true
 
 **毕业生报到、改派、报到证补办流程**
 
-<img class="src-shot" src="/img/sources/lixiao-zhinan/10.webp" alt="" loading="lazy">
-
 01
 
 **报到**
@@ -176,8 +166,6 @@ verified: true
 
 毕业生应妥善保管《报到证》，若不慎将《报到证》遗失，应持签约单位出具的有关证明及时到毕业生就业指导中心申请补办，由学校开具介绍信到天津市大中专毕业生就业指导中心补办。
 
-<img class="src-shot" src="/img/sources/lixiao-zhinan/12.webp" alt="" loading="lazy">
-
 作为一名即将毕业的天工大优秀学生，
 
 当你们初入社会，步入工作。
@@ -200,13 +188,9 @@ verified: true
 
 前途繁花似锦，归来仍是少年。
 
-<img class="src-shot" src="/img/sources/lixiao-zhinan/13.webp" alt="" loading="lazy">
-
 <img class="src-shot" src="/img/sources/lixiao-zhinan/14.webp" alt="" loading="lazy">
 
 **「就想与你，协手共进 」**
-
-<img class="src-shot" src="/img/sources/lixiao-zhinan/15.webp" alt="" loading="lazy">
 
 排版 | 周莘蕊
 

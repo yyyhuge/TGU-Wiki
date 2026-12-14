@@ -9,3 +9,6 @@ docs/.vitepress/cache
 # 本地构建产物与脚本临时目录
 docs/.vitepress/.temp
 .tmp-*
+
+# 本地预览目录
+.preview/

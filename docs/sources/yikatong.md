@@ -40,8 +40,6 @@ verified: true
 
 ❖领取虚拟校园卡。微信扫描下方二维码绑定“天津工业大学”微校园，需输入信息门户密码进行身份认证，如有忘记密码或其它关联失败情况可联系学校网络安全和信息化办公室解决。
 
-<img class="src-shot" src="/img/sources/yikatong/01.webp" alt="" loading="lazy">
-
 <img class="src-shot" src="/img/sources/yikatong/02.webp" alt="" loading="lazy">
 
 绑定成功后，进入微信联系人-天津工业大学-校园一卡通即可实现：
@@ -93,12 +91,6 @@ verified: true
 **图书馆综合管理**
 
 一卡通通过与图书馆多系统的对接，多场景实现“卡、码、脸”通用，便捷实现图书馆进、出，借、还书等功能。
-
-<img class="src-shot" src="/img/sources/yikatong/10.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/yikatong/11.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/yikatong/12.webp" alt="" loading="lazy">
 
 **天津工业大学校园一卡通**
 

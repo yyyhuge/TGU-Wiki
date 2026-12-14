@@ -136,8 +136,6 @@ PART
 
 收费标准：（天津工业大学全日制学生）
 
-<img class="src-shot" src="/img/sources/xinsheng-xueqi/11.webp" alt="" loading="lazy">
-
 **注意：**
 
 1、为了泳客的身体健康和安全，购票时请关注《游泳须知》、遵守馆内制度，不符合条件者请自觉退出。
@@ -381,8 +379,6 @@ PART
 **新学期加油！**
 
 **· END ·**
-
-<img class="src-shot" src="/img/sources/xinsheng-xueqi/32.webp" alt="" loading="lazy">
 
 ◆开学季丨“没关系，勇敢地申请吧，这是国家对你的信任！”
 

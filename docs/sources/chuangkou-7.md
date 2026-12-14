@@ -100,8 +100,6 @@ verified: true
 
 如需了解更多相关信息可扫描下方二维码关注天津工业大学国资处公众号。
 
-<img class="src-shot" src="/img/sources/chuangkou-7/12.webp" alt="图片" loading="lazy">
-
 **END**
 
 图文来源 | 党委办公室 （校长办公室） 国有资产与设备管理处

@@ -200,8 +200,6 @@ verified: true
 
 2.进入登陆页面，输入本人学号及密码（初始密码为本人身份证号码后6位，最后一位为x，无需区分大小写）。输入正确验证码后，进入主页面。如下图：
 
-<img class="src-shot" src="/img/sources/jiuye-xitong/25.webp" alt="" loading="lazy">
-
 <img class="src-shot" src="/img/sources/jiuye-xitong/26.webp" alt="" loading="lazy">
 
 <img class="src-shot" src="/img/sources/jiuye-xitong/27.webp" alt="" loading="lazy">
@@ -209,12 +207,6 @@ verified: true
 （三）信息填写
 
 基础信息、升学信息、就业信息填写与PC端填写方式一致，可参看“PC端使用教程”，填写相关信息。如下图：
-
-<img class="src-shot" src="/img/sources/jiuye-xitong/28.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/jiuye-xitong/29.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/jiuye-xitong/30.webp" alt="" loading="lazy">
 
 <img class="src-shot" src="/img/sources/jiuye-xitong/31.webp" alt="" loading="lazy">
 

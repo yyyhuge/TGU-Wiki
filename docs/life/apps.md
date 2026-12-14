@@ -156,9 +156,6 @@ verified: false
 ## 七、常用二维码
 
 <div class="qr-grid">
-<img src="/img/life/welcome/p10-02.webp" alt="扫码入口二维码">
-<img src="/img/life/welcome/p10-08.webp" alt="企业微信绑定二维码">
-<img src="/img/life/welcome/p10-10.webp" alt="二维码 3">
 </div>
 
 ::: warning 二维码会过期
@@ -173,3 +170,7 @@ verified: false
 - [校园通行与认路](/guide/transport)：楼栋、苑区、校内交通
 - [原文 · 校园 VPN 使用指南](/sources/vpn)
 - [原文 · 信息门户新生须知](/sources/menhu-xuzhi)
+
+::: info 来源与时效
+依据学校官方发布与公开资料整理，最后核实 2026-12-14。以学校最新通知为准。
+:::

@@ -43,10 +43,6 @@ verified: true
 | **场馆** | 体育馆主副馆、游泳馆春节假期闭馆，其余时间 9:00—21:00（游泳馆 20:40 清池）；室外运动场正常开放 |
 | **师生服务中心** | 保留值班窗口，办事前先看门口公告或打 022-83955890 |
 
-![假期食堂与服务安排（原文配图）](/img/sources/hanjia-zhinan/05.webp)
-
-![假期时间安排（原文配图）](/img/sources/hanjia-zhinan/06.webp)
-
 ::: warning 春节那几天是真空档
 浴室、开水房在春节前后会整体停供（通常一周多），留校要提前把热水、洗浴安排好，或者干脆回家过完年再返校。
 :::
@@ -102,3 +98,6 @@ verified: true
 - 原文链接：<https://mp.weixin.qq.com/s/uLrWdsyh5buIFs5JWuxNrQ>
 - 原文全文（含各部门值班表配图）：[@TGUer | 寒假校园生活指南](/sources/hanjia-zhinan)
 :::
+
+## 相关页面
+

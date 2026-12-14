@@ -56,8 +56,6 @@ verified: true
 
 座位预约使用全流程
 
-<img class="src-shot" src="/img/sources/tushuguan-zuowei/05.webp" alt="" loading="lazy">
-
 <img class="src-shot" src="/img/sources/tushuguan-zuowei/06.webp" alt="" loading="lazy">
 
 **温馨提示**
@@ -76,8 +74,6 @@ verified: true
 **五、违约规则**
 
 <img class="src-shot" src="/img/sources/tushuguan-zuowei/10.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/tushuguan-zuowei/11.webp" alt="" loading="lazy">
 
 若周一违约达到3次，则周二到周日禁止预约，下一个周一将会恢复预约。
 

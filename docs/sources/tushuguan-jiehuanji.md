@@ -53,8 +53,6 @@ verified: true
 | 5 | 理工一图书自助借还机 | 图书馆A302 |
 | 6 | 理工二图书自助借还机 | 图书馆A402 |
 
-<img class="src-shot" src="/img/sources/tushuguan-jiehuanji/03.webp" alt="" loading="lazy">
-
 **二、如何使用机器借书？**
 
 第一步：在主界面点击“借书”按钮
@@ -71,15 +69,11 @@ verified: true
 
 <img class="src-shot" src="/img/sources/tushuguan-jiehuanji/06.webp" alt="" loading="lazy">
 
-<img class="src-shot" src="/img/sources/tushuguan-jiehuanji/07.webp" alt="" loading="lazy">
-
 **三、如何还书与续借？**
 
 需要“归还”时，点击“还书”按钮，直接将书脊向下沿V型槽放到底，一次最多可以放5本，系统识别出图书后，点“确认”。显示“还书成功”，无需放一卡通。
 
 <img class="src-shot" src="/img/sources/tushuguan-jiehuanji/08.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/tushuguan-jiehuanji/09.webp" alt="" loading="lazy">
 
 还书后可以点击“查询”，查看是否还书成功，如有问题请勿离开，立即前往服务台处理。
 
@@ -90,8 +84,6 @@ verified: true
 **温馨提示**
 
 设备不支持手机NFC功能。
-
-<img class="src-shot" src="/img/sources/tushuguan-jiehuanji/11.webp" alt="" loading="lazy">
 
 **-END-**
 

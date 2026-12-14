@@ -244,6 +244,7 @@ export default defineConfig({
       { text: '手册', link: '/handbook/', activeMatch: '/handbook/' },
       { text: '原文', link: '/sources/', activeMatch: '/sources/' },
       { text: '常用信息', link: '/about/links', activeMatch: '/about/links' },
+      { text: '友链', link: '/about/friends', activeMatch: '/about/friends' },
       {
         text: '参与',
         items: [
@@ -361,6 +362,7 @@ export default defineConfig({
             { text: '常用网址与电话', link: '/about/links' },
             { text: '师生服务中心', link: '/about/service-center' },
             { text: '常用公众号', link: '/about/wechat-accounts' },
+            { text: '友链 · 其他高校 Wiki', link: '/about/friends' },
             { text: '免责声明', link: '/about/disclaimer' },
             { text: '贡献指南', link: '/about/contributing' },
             { text: '写作规范', link: '/about/style-guide' },

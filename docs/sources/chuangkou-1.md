@@ -16,10 +16,6 @@ verified: true
 本文为**原文照录**，文字与图片均取自天工师生服务中心，发布于 2026-06-16。原文链接：[https://mp.weixin.qq.com/s/umJVamEdd0cN4_BO4gu8FQ](https://mp.weixin.qq.com/s/umJVamEdd0cN4_BO4gu8FQ)
 :::
 
-<img class="src-shot" src="/img/sources/chuangkou-1/01.webp" alt="图片" loading="lazy">
-
-<img class="src-shot" src="/img/sources/chuangkou-1/02.webp" alt="图片" loading="lazy">
-
 **还不了解师生服务中心**
 
 **各个窗口的服务事项**

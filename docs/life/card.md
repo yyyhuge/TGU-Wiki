@@ -90,8 +90,6 @@ verified: true
 
 绑定成功后，微信「通讯录 → 天津工业大学 → 校园一卡通」里能看到这些功能，原文每一步都有截图：
 
-![绑定微校园：扫码进入](/img/sources/yikatong/01.webp)
-
 ![输入信息门户密码完成身份认证](/img/sources/yikatong/02.webp)
 
 **付款码 / 认证码**——食堂、超市、门禁刷码都用它：
@@ -114,13 +112,7 @@ verified: true
 
 ![缴电费入口](/img/sources/yikatong/09.webp)
 
-![账单与交易明细](/img/sources/yikatong/10.webp)
-
 **遗失补卡**——去师生服务中心，在财务自助区自助补卡：
-
-![自助补卡机](/img/sources/yikatong/11.webp)
-
-![补卡流程](/img/sources/yikatong/12.webp)
 
 ## 八、卡、码、脸：三种方式，各有边界
 

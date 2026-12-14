@@ -100,3 +100,7 @@ verified: false
 - [奖助学金与综测](/study/scholarship)：助学金、贷款与综测算法
 - [综测与德育评价](/study/evaluation)：评价流程与申诉
 - [学科竞赛目录](/study/competitions)：能换奖励金的 95 项比赛
+
+::: info 来源与时效
+依据学校官方发布与公开资料整理，最后核实 2026-12-14。以学校最新通知为准。
+:::

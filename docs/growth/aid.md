@@ -159,17 +159,9 @@ verified: true
 
 登录 `zhxg.tiangong.edu.cn` → 学工系统 → 生源地贷款申请 → 按银行类型填金额/回执码 → 提交后自动通过，在「生源地贷款结果」里看状态。填错了不要重复提交，找辅导员在「生源地贷款管理」里删掉记录再重新发起。
 
-![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/04.webp)
-
 ![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/05.webp)
 
 ![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/06.webp)
-
-![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/07.webp)
-
-![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/08.webp)
-
-![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/09.webp)
 
 ![学工系统生源地贷款填报（原文配图）](/img/sources/lvse-tongdao/10.webp)
 
@@ -196,3 +188,6 @@ verified: true
 ::: info 来源与时效
 办理流程依据学校《家庭经济困难学生认定管理规定实施细则》《新生入学绿色通道管理规定》《国家助学贷款管理规定实施细则》整理，最后核实 2026-11-29。金额与名额以当年评审通知为准。
 :::
+
+## 相关页面
+

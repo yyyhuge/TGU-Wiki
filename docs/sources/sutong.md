@@ -22,8 +22,6 @@ verified: true
 
 见字如面！迎新系统今日已正式开放，为帮助大家熟悉操作流程，这份操作指南一定要收藏转发哟~
 
-<img class="src-shot" src="/img/sources/sutong/02.webp" alt="" loading="lazy">
-
 **登录网站**
 
 <img class="src-shot" src="/img/sources/sutong/03.webp" alt="" loading="lazy">
@@ -41,8 +39,6 @@ http://yingxin.tiangong.edu.cn
 8位身份证号上的出生日期
 
 <img class="src-shot" src="/img/sources/sutong/04.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/sutong/05.webp" alt="" loading="lazy">
 
 **操作说明**
 
@@ -151,8 +147,6 @@ http://yingxin.tiangong.edu.cn
 *当前新生数据正在交换中，建议报到后再绑定操作*
 
 微信中扫描下方二维码，按「学号」绑定企业号后进入校园一卡通进行充值，默认密码为tjgd身份证后六位数字。
-
-<img class="src-shot" src="/img/sources/sutong/20.webp" alt="" loading="lazy">
 
 3.一卡通实体卡在迎新报到当天现场由各学院发放。
 

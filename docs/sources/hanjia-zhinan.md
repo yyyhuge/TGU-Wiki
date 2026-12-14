@@ -46,10 +46,6 @@ verified: true
 
 **教工自1月27日至2月26日为假期，2月27日(星期五)正式上班。**
 
-<img class="src-shot" src="/img/sources/hanjia-zhinan/05.webp" alt="" loading="lazy">
-
-<img class="src-shot" src="/img/sources/hanjia-zhinan/06.webp" alt="" loading="lazy">
-
 <img class="src-shot" src="/img/sources/hanjia-zhinan/07.webp" alt="" loading="lazy">
 
 <img class="src-shot" src="/img/sources/hanjia-zhinan/08.webp" alt="" loading="lazy">

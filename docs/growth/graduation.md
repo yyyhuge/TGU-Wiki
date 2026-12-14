@@ -89,13 +89,9 @@ verified: false
 
 **两证与派遣流程**（原文图）：
 
-![就业报到证与户口迁移证](/img/sources/lixiao-zhinan/07.webp)
-
 ![毕业生派遣流程](/img/sources/lixiao-zhinan/08.webp)
 
 ![档案里有什么、有什么用](/img/sources/lixiao-zhinan/09.webp)
-
-![就业指导中心联系方式](/img/sources/lixiao-zhinan/05.webp)
 
 ![各学院就业工作联系方式](/img/sources/lixiao-zhinan/06.webp)
 
@@ -109,3 +105,6 @@ verified: false
 - 《就业系统｜学生使用手册》2018-04-02：<https://mp.weixin.qq.com/s/S-CB0SeQRk00q-s2Ytd6RQ>（原文全文：[就业系统学生使用手册](/sources/jiuye-xitong)）
 - 两篇均为早年口径，**系统入口与部门电话以当年通知为准**；就业数据见[就业与升学](/growth/employment)。
 :::
+
+## 相关页面
+

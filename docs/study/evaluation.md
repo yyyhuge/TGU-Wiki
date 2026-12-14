@@ -108,3 +108,7 @@ verified: false
 - [奖助学金与综测](/study/scholarship)
 - [学分绩与绩点](/study/gpa)
 - [学生荣誉体系](/study/honors)
+
+::: info 来源与时效
+依据学校官方发布与公开资料整理，最后核实 2026-12-14。以学校最新通知为准。
+:::

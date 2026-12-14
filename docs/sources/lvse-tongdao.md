@@ -130,8 +130,6 @@ verified: true
 
 若信息填写错误，联系辅导员在生源地贷款管理删除该生审核信息后，学生再次发起申请
 
-<img class="src-shot" src="/img/sources/lvse-tongdao/04.webp" alt="" loading="lazy">
-
 **学费减免**
 
 申请学费减免的学生，需在迎新系统申请并将相关证明材料在开学一周内交至学院辅导员。
@@ -172,19 +170,13 @@ verified: true
 
 <img class="src-shot" src="/img/sources/lvse-tongdao/06.webp" alt="image.webp" loading="lazy">
 
-<img class="src-shot" src="/img/sources/lvse-tongdao/07.webp" alt="" loading="lazy">
-
 **世界小・天工大**
-
-<img class="src-shot" src="/img/sources/lvse-tongdao/08.webp" alt="" loading="lazy">
 
 崭新的旅程，天工大与你温暖相伴。
 
 无论你从哪里奔赴而来，我们都愿守护你的求学之路。
 
 祝愿你在天工开启崭新篇章，收获成长，闪闪发光！🌱
-
-<img class="src-shot" src="/img/sources/lvse-tongdao/09.webp" alt="" loading="lazy">
 
 图文来源丨学生资助中心
 
