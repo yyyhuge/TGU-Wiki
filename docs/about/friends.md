@@ -11,7 +11,7 @@ verified: true
 
 # 友链 · 其他高校的校园 Wiki
 
-做校园知识库的不止我们一家。下面按用途分三类，**同类校园生活指南收了 35 个**，都是逐个打开、确认真有内容的站点，不是只看 HTTP 200 就收。
+做校园知识库的不止我们一家。下面按用途分三类，**同类校园生活指南收了 36 个**，都是逐个打开、确认真有内容的站点，不是只看 HTTP 200 就收。
 
 ::: tip 怎么用这些站
 - **想看别人怎么写"入学"**：优先看[浙大新生指引](https://zjuers.com/welcome/)、[西邮 Wiki](https://wiki.cooo.site/)、[SJTU-Wiki](https://sjtu-geek.github.io/SJTU-Wiki/)；
@@ -20,7 +20,7 @@ verified: true
 - 各校政策差别很大，**涉及具体规则只认本校官方文件**。
 :::
 
-## 一、同类校园生活指南（35 个）
+## 一、同类校园生活指南（36 个）
 
 都是学生自发维护的"非官方校园生活/新生指南"类站点，按学校名排序。
 
@@ -40,6 +40,8 @@ verified: true
 | 华南理工大学 | [SCUTWiki](https://scutwiki.com) | 学生维护的校园百科 |
 | 济南大学 | [济大校园通](https://ujn.matehub.top) | 地点、电话、规章制度与实用工具 |
 | 江苏大学 | [UJS 生存指南](https://github.com/AinzFn/UJS-Survival-Guide) | 校园通与新生指南 |
+| 南开大学 | [nkuwiki 南开百科](https://github.com/NKU-WIKI/nkuwiki) | 开源共治的南开知识库（官网 nkuwiki.com 本次核验连接失败，先给仓库入口） |
+| 南开大学 | [nkuwiki 南开百科](https://github.com/NKU-WIKI/nkuwiki) | 开源共治的南开知识库（官网 nkuwiki.com 本次核验连接失败，先给仓库入口） |
 | 南京大学 | [SurviveNJU-CS](https://github.com/foxsplendid/SurviveNJU-CS) | 泛 CS 方向的学习与校园指南 |
 | 南京航空航天大学 | [NUAA-Guide](https://github.com/SSSSSea6/NUAA-Guide) | 南航校园指北 |
 | 南京邮电大学 | [NJUPT-NAVI](https://njuptnavi.top/) | 整合公开资源，减少信息差 |
