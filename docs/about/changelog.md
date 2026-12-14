@@ -12,6 +12,18 @@ verified: true
 
 ## 2026-12
 
+### 12-14 · 友链扩容到 50+ 个高校站点
+
+- **同类校园生活指南**从 6 个扩到 **35 个**：新增 SJTU-Wiki、nkuwiki 同源的 NKUStudy、FZU-Wiki、西交 SurviveXJTU、中大 Survive SYSU、北邮生存指南、华工手册、华北电力 NCEPU Wiki、南邮 NJUPT-NAVI、西南交大 Wiki、福师大 Wiki、青岛理工 QUT-Wiki、南开课程导航等；每个都实际打开核对标题与正文。
+- **课程资料类**补入复旦 Courses Wiki、NKUStudy、Baoyan-Wiki、0xFFFF CS Wiki 等；通用资源保持 6 个。
+- 候选里 8 个站点因 SSL 异常、连接重置或实际为域名出售页被剔除。
+
+### 12-14 · 友链扩容到 50+ 个高校站点
+
+- **同类校园生活指南**从 6 个扩到 **35 个**：新增 SJTU-Wiki、nkuwiki 同源的 NKUStudy、FZU-Wiki、西交 SurviveXJTU、中大 Survive SYSU、北邮生存指南、华工手册、华北电力 NCEPU Wiki、南邮 NJUPT-NAVI、西南交大 Wiki、福师大 Wiki、青岛理工 QUT-Wiki、南开课程导航等；每个都实际打开核对标题与正文。
+- **课程资料类**补入复旦 Courses Wiki、NKUStudy、Baoyan-Wiki、0xFFFF CS Wiki 等；通用资源保持 6 个。
+- 候选里 8 个站点因 SSL 异常、连接重置或实际为域名出售页被剔除。
+
 ### 12-14 · 链接修复、友链扩容、导航重排
 
 - **修复失效链接**：页面底部「发现错误？直接改这一页」与 404 页的 Issues 链接指向了不存在的 `yyyhuge/tiangong-wiki`，改为正确的 `yyyhuge/TGU-Wiki`；贡献指南里的仓库名与 clone 命令同步更正；写作规范里的示例图片不再渲染成死图。
