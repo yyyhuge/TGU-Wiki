@@ -96,7 +96,6 @@ export default defineConfig({
       study: '学业',
       growth: '成长',
       handbook: '学生手册',
-      reference: '资料库',
       about: '关于本站'
     }
     const seg = rel.split('/').filter(Boolean)
@@ -243,7 +242,7 @@ export default defineConfig({
       { text: '学业', link: '/study/course', activeMatch: '/study/' },
       { text: '成长', link: '/growth/clubs', activeMatch: '/growth/' },
       { text: '手册', link: '/handbook/', activeMatch: '/handbook/' },
-      { text: '资料库', link: '/reference/', activeMatch: '/reference/' },
+      { text: '原文', link: '/sources/', activeMatch: '/sources/' },
       { text: '常用信息', link: '/about/links', activeMatch: '/about/links' },
       {
         text: '参与',
@@ -271,6 +270,9 @@ export default defineConfig({
             { text: '2026 报考指南（原版）', link: '/guide/admission-guide' },
             { text: '2025 入学手册（全文）', link: '/guide/enrollment-handbook' },
             { text: '新生防骗清单', link: '/guide/anti-fraud' },
+            { text: '新生闯关攻略', link: '/guide/freshman-quest' },
+            { text: '军训', link: '/guide/military' },
+            { text: '寒暑假与留校', link: '/guide/vacation' },
           ]
         },
         {
@@ -293,6 +295,7 @@ export default defineConfig({
             { text: '医疗与医保', link: '/life/health' },
             { text: '底商与服务网点', link: '/life/shops' },
             { text: '常用软件与账号', link: '/life/apps' },
+            { text: '校园网与信息化服务', link: '/life/network' },
           ]
         },
         {
@@ -341,7 +344,8 @@ export default defineConfig({
             { text: '大学生创新创业训练计划', link: '/growth/practice#二、大学生创新创业训练计划-大创' },
             { text: '中国国际大学生创新大赛', link: '/growth/practice#三、中国国际大学生创新大赛' },
             { text: '资助与助学', link: '/growth/aid' },
-            { text: '就业与升学', link: '/growth/employment' }
+            { text: '就业与升学', link: '/growth/employment' },
+            { text: '毕业与离校', link: '/growth/graduation' }
           ]
         },
         {
@@ -364,13 +368,84 @@ export default defineConfig({
           ]
         }
       ],
-      '/reference/': [
+      '/handbook/': handbookSidebar(),
+      '/sources/': [
         {
-          text: '资料归档',
-          items: [{ text: '归档说明', link: '/reference/' }]
-        }
+          text: '原文收录',
+          items: [{text: '总目录', link: '/sources/'}]
+        },
+        {
+          text: '迎新与入学',
+          collapsed: true,
+          items: [
+            { text: '天工迎新季丨2026级新生入学“绿色通道”办理指南', link: '/sources/lvse-tongdao' },
+            { text: '2026级TGUer速看！军训最全指南请查收', link: '/sources/junxun' },
+            { text: '天工迎新季 | 宠新上线，入校不迷路！', link: '/sources/ruxiao-bumilu' },
+            { text: '天工迎新季丨新生必看！速通攻略！', link: '/sources/sutong' },
+            { text: '天工迎新季丨天工新生到校&校园生活指南', link: '/sources/daoxiao-shenghuo' },
+            { text: '开学季丨@TGUer，新学期生活指南一键GET', link: '/sources/xinsheng-xueqi' },
+          ]
+        },
+        {
+          text: '校园生活',
+          collapsed: true,
+          items: [
+            { text: '@TGUer | 寒假校园生活指南', link: '/sources/hanjia-zhinan' },
+            { text: '叮！快来查收你的校园美食指南', link: '/sources/meishi' },
+            { text: '2024夏季空调使用指南', link: '/sources/kongtiao' },
+            { text: '天工新生指南：带你了解校园一卡通', link: '/sources/yikatong' },
+            { text: '2022学年缴费指南，请查收！', link: '/sources/jiaofei' },
+          ]
+        },
+        {
+          text: '学习与奖励',
+          collapsed: true,
+          items: [
+            { text: '@TGUer丨以奖励行 以誉致远-天工评奖评优体系全指南', link: '/sources/pingjiang-pingyou' },
+          ]
+        },
+        {
+          text: '图书馆',
+          collapsed: true,
+          items: [
+            { text: '迎新"图"攻略丨图书馆座位预约使用指南', link: '/sources/tushuguan-zuowei' },
+            { text: '迎新"图"攻略丨图书馆门禁的三种打开方式', link: '/sources/tushuguan-menjin' },
+            { text: '迎新"图"攻略丨图书馆查询机使用指南', link: '/sources/tushuguan-chaxunji' },
+            { text: '迎新"图"攻略丨图书馆自助借还机使用指南', link: '/sources/tushuguan-jiehuanji' },
+          ]
+        },
+        {
+          text: '办事与窗口',
+          collapsed: true,
+          items: [
+            { text: '@TGUer丨有困难、有意见、有建议，这些电话请牢记！', link: '/sources/fuwu-dianhua' },
+            { text: '教务处咨询方式一览', link: '/sources/jwc-zixun' },
+            { text: '校园办事指南 认准“天工师生服务中心”服务号！', link: '/sources/shisheng-fuwu' },
+            { text: '窗口介绍 | 1号窗口 党委办公室（校长办公室 ）', link: '/sources/chuangkou-1' },
+            { text: '窗口介绍 | 4号窗口 工业技术研究院', link: '/sources/chuangkou-4' },
+            { text: '窗口介绍 | 7号窗口 国有资产与设备管理处', link: '/sources/chuangkou-7' },
+          ]
+        },
+        {
+          text: '就业与毕业',
+          collapsed: true,
+          items: [
+            { text: '就业系统 | 学生使用手册', link: '/sources/jiuye-xitong' },
+            { text: '毕业季|天工大最全离校指南', link: '/sources/lixiao-zhinan' },
+          ]
+        },
+        {
+          text: '网络与账号',
+          collapsed: true,
+          items: [
+            { text: '新版天工校园VPN使用指南', link: '/sources/vpn' },
+            { text: '新版VPN系统使用手册', link: '/sources/vpn-shouce' },
+            { text: '天津工业大学邮箱账户申请流程', link: '/sources/youxiang' },
+            { text: '信息门户新生须知', link: '/sources/menhu-xuzhi' },
+            { text: '信息门户重置密码方式', link: '/sources/mima-zhongzhi' },
+          ]
+        },
       ],
-      '/handbook/': handbookSidebar()
     },
 
     search: {

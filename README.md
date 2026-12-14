@@ -15,7 +15,7 @@
 | **学业** | 学院与专业介绍、培养方案与课程结构、选课系统使用、学分绩点换算、考试补考重修、学籍异动、转专业与辅修、纪律处分、奖助学金与综测 |
 | **成长** | 学生组织与社团名录、校园特色活动、实践与大创、学科竞赛清单、资助政策、就业与升学 |
 | **学生手册** | 35 篇规章制度原文，按办法拆分，可全文检索（学籍管理、考核与成绩、课外实践学分、资助、评优等） |
-| **资料库** | 共建表格 28 个子表的逐条原文归档，含原表图片与链接 |
+| **原文收录** | 学校各部门公众号与网信办官网原文 29 篇，文字照录、图片本地化，每篇标注公众号、发布时间与原文链接 |
 
 ## 最常被搜到的问题
 
@@ -33,9 +33,9 @@
 ## 内容从哪来、可信到什么程度
 
 - **一手来源优先**：学校官网与各部门公示（教务处、图书馆、场馆中心、后勤、财务处、招办）、学生手册原文、官方迎新资料。
-- **在校生共建**：腾讯文档《天津工业大学 2026 新生攻略》28 个子表，逐条归档在「资料库」，正文页同步附「原表条目照录」。
+- **在校生共建**：在校同学按就读体验补充与订正，逐条并入正文，不另设附录。
 - **每页标注来源与核实日期**；尚未核实的内容明确写「待核实」，不与官方口径混排。
-- **冲突处理原则**：官方文件 > 共建表格 > 学长经验；冲突处会在页内注明取舍理由。
+- **冲突处理原则**：官方文件优先，其次是在校经验；冲突处会在页内注明取舍理由。
 
 ## 站内直达
 
@@ -45,8 +45,8 @@
 - [新生入学全流程](https://yyyhuge.github.io/TGU-Wiki/guide/checkin.html) ｜ [宿舍与入住](https://yyyhuge.github.io/TGU-Wiki/guide/dorm.html) ｜ [缴费与绿色通道](https://yyyhuge.github.io/TGU-Wiki/guide/payment.html)
 - [食堂与外卖](https://yyyhuge.github.io/TGU-Wiki/life/canteen.html) ｜ [快递与驿站](https://yyyhuge.github.io/TGU-Wiki/life/express.html) ｜ [图书馆与自习](https://yyyhuge.github.io/TGU-Wiki/life/library.html) ｜ [阳光跑](https://yyyhuge.github.io/TGU-Wiki/life/running.html) ｜ [常用软件与账号](https://yyyhuge.github.io/TGU-Wiki/life/apps.html)
 - [选课与培养方案](https://yyyhuge.github.io/TGU-Wiki/study/course.html) ｜ [学分绩点](https://yyyhuge.github.io/TGU-Wiki/study/gpa.html) ｜ [考试·补考·重修](https://yyyhuge.github.io/TGU-Wiki/study/exam.html) ｜ [转专业](https://yyyhuge.github.io/TGU-Wiki/study/transfer.html)
+- [原文收录（29 篇）](https://yyyhuge.github.io/TGU-Wiki/sources/)
 - [学生手册全文目录](https://yyyhuge.github.io/TGU-Wiki/handbook/) ｜ [2025 级新生入学手册全文](https://yyyhuge.github.io/TGU-Wiki/guide/enrollment-handbook.html)
-- [资料库归档](https://yyyhuge.github.io/TGU-Wiki/reference/)
 
 ## 参与共建
 

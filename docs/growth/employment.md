@@ -143,3 +143,9 @@ verified: true
 ::: info 来源与时效
 升学、保研与就业结构数据取自[《2026 年本科报考指南》](https://zsb.tiangong.edu.cn/2026/0622/c193a115945/page.htm)与[《2026 年招生咨询常见问题解答》](https://zsb.tiangong.edu.cn/2026/0622/c193a115944/page.htm)，2024 届明细取自[《2023-2024 学年本科教学质量报告》](https://xxgk.tiangong.edu.cn/2026/0106/c3831a112030/page.htm)，学院数据取自各学院官网原文（链接见上表），最后核实 2026-11-29。分专业数据学校未统一公布，本页不编造。
 :::
+
+## 相关页面
+
+- [毕业与离校](/growth/graduation)：就业系统填报、报到证与档案
+- [原文 · 就业系统使用手册](/sources/jiuye-xitong)
+- [原文 · 离校指南](/sources/lixiao-zhinan)

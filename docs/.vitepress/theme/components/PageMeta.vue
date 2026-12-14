@@ -17,7 +17,10 @@ const source = computed<string[]>(() => {
 
 const updated = computed<string>(() => {
   const v = frontmatter.value.updated
-  return v ? String(v) : ''
+  if (!v) return ''
+  // YAML 里的 2026-12-13 会被解析成 Date，序列化后是 ISO 串，这里统一成 YYYY-MM-DD
+  const m = String(v).match(/^\d{4}-\d{2}-\d{2}/)
+  return m ? m[0] : String(v)
 })
 
 const verified = computed<boolean | null>(() => {

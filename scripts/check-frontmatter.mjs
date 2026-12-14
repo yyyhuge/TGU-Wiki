@@ -16,7 +16,7 @@ import {
 
 const ROOT = 'docs'
 // 目录即规则：这些目录下的每一页都要有 title/description/updated/source
-const CHECK_DIRS = ['guide', 'life', 'study', 'growth', 'about', 'reference']
+const CHECK_DIRS = ['guide', 'life', 'study', 'growth', 'about', 'sources']
 const strict = process.argv.includes('--strict')
 
 const walk = (dir) => {
@@ -53,18 +53,14 @@ for (const dir of CHECK_DIRS) {
     }
 
     const data = parsed.data
-    // reference/ 下是表格原文归档，只要求 title + updated
-    const isArchive = rel.startsWith('reference/')
     const result = validatePage({
       rel,
-      data: isArchive
-        ? { description: '资料归档页', ...data }
-        : data
+      data
     })
     errors.push(...result.errors)
     warnings.push(...result.warnings)
 
-    if (!isArchive && needsSource(rel) && !('source' in data)) {
+    if (needsSource(rel) && !('source' in data)) {
       errors.push(
         `${rel}  缺少 source（${rel.split('/')[0]} 栏目的内容必须标注来源）`
       )

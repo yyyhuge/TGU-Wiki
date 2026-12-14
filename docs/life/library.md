@@ -56,7 +56,9 @@ verified: true
 
 ## 三、入馆与校外访问
 
-- **入馆**：刷本人一卡通过门禁；校外读者需身份证 + 单位介绍信登记。
+刷、扫、刷脸三种方式都能进门禁，具体操作见下面「进门与借还的实操细节」。
+
+- **入馆**：刷本人一卡通、扫企业微信「认证码」、或刷脸；校外读者需身份证 + 单位介绍信登记。
 - **馆内禁止**：吸烟、携带易燃易爆品、在阅览区吃东西（白水除外）、占座、长期占用存包柜。
 - **校外用数据库**：走学校 VPN `vpn.tiangong.edu.cn`，使用手册在网信办网站，咨询电话 **83955509**。
 - **研讨间只对教师和研究生开放**，本科生不能预约；需要用讨论空间，去空教室或学院自习室。
@@ -69,6 +71,37 @@ verified: true
 1. 微信扫码安装「**学习通**」；
 2. 注册时**绑定单位填「天津工业大学图书馆」**（填错就找不到座位图）；
 3. 首页 → 天津工业大学图书馆 → 座位预约。
+
+### 视频演示（2026-09 官方录制，已本地化）
+
+两段录像加起来不到 3 分钟，比文字快：第一段是绑定单位、进入「座位预约」；第二段是从选座到签到的完整流程。
+
+<div class="video-grid">
+<figure>
+<video src="/videos/library/seat-bind.mp4" poster="/videos/library/seat-bind.jpg" controls preload="metadata" playsinline></video>
+<figcaption>① 绑定单位 → 进入座位预约（30 秒）</figcaption>
+</figure>
+<figure>
+<video src="/videos/library/seat-flow.mp4" poster="/videos/library/seat-flow.jpg" controls preload="metadata" playsinline></video>
+<figcaption>② 选座 → 签到 → 暂离与退座（2 分钟）</figcaption>
+</figure>
+</div>
+
+### 操作界面（原文逐步截图）
+
+![学习通扫码下载](/img/sources/tushuguan-zuowei/02.webp)
+
+![绑定单位填「天津工业大学图书馆」](/img/sources/tushuguan-zuowei/05.webp)
+
+![座位预约页面：预约/快速预约/记录](/img/sources/tushuguan-zuowei/06.webp)
+
+![预约规则弹窗（先读完再点开始预约）](/img/sources/tushuguan-zuowei/08.webp)
+
+![签到与选座界面](/img/sources/tushuguan-zuowei/10.webp)
+
+![暂离与退座](/img/sources/tushuguan-zuowei/11.webp)
+
+![违约累计的后果](/img/sources/tushuguan-zuowei/13.webp)
 
 ### 规则
 
@@ -163,6 +196,120 @@ jwc.tiangong.edu.cn（教务处）
 通过教务系统查到空闲教室后可以自行找位置自习；若要以班级名义长期占用，需在**黑板写明占用班级与时间**，别用纸条占座。
 :::
 
+### 进馆：门禁的三种打开方式
+
+**① 刷卡**
+
+把一卡通放在闸机外侧的读卡区**停 1 秒**，闸机开 5—10 秒，往前走别犹豫。
+
+![刷一卡通过闸](/img/sources/tushuguan-menjin/02.webp)
+
+- **不支持手机 NFC**，手机贴上去没用；
+- 天津市大学软件学院的师生只能刷天工大校园一卡通，**刷脸和认证码都用不了**。
+
+![软件学院只能用一卡通进出](/img/sources/tushuguan-menjin/03.webp)
+
+**② 刷脸**
+
+人停在闸机外侧 1 秒，平视摄像头，把整张脸放进屏幕上的方框；脚尖与闸机外侧齐平识别最稳，多试几个角度。
+
+![刷脸识别](/img/sources/tushuguan-menjin/04.webp)
+
+帽子、口罩、眼镜都会影响识别，识别慢就摘掉再试。**闸机上刷出别人的名字**说明人脸库信息不对，去师生服务中心更新人脸库（见下图提示）。
+
+![刷脸失败的两种情况](/img/sources/tushuguan-menjin/05.webp)
+
+**③ 扫码（企业微信认证码）**
+
+企业微信「天津工业大学」→「校园一卡通」→「认证码」，把码贴到闸机上那个**正方形白色读卡内芯**。识别失败就刷新认证码重扫。
+
+![企业微信认证码扫码入馆](/img/sources/tushuguan-menjin/06.webp)
+
+没有企业微信的同学用微信扫码按页面提示注册，账号是学号、初始密码 `tjgd` + 身份证后六位（没有加号）；密码错误或忘记密码找网信办信息应用科。
+
+![扫码注册与密码说明](/img/sources/tushuguan-menjin/07.webp)
+
+![认证码识别失败的提示](/img/sources/tushuguan-menjin/08.webp)
+
+![三种方式对比小结](/img/sources/tushuguan-menjin/09.webp)
+
+### 自助借还机：8 台，借还续借都在机器上
+
+**位置**：二楼中央大厅服务台对面 2 台；六个借阅区各 1 台——A206 语言、A201 文学、A309 社科一、B330 社科二、A302 理工一、A402 理工二。
+
+![二楼中央大厅的两台机器](/img/sources/tushuguan-jiehuanji/02.webp)
+
+![各借阅区机器分布](/img/sources/tushuguan-jiehuanji/03.webp)
+
+**借书四步**：
+
+1. 主界面点「借书」：
+
+![点借书](/img/sources/tushuguan-jiehuanji/04.webp)
+
+2. 放一卡通到指定位置，输密码（默认 `Tgu@` + 身份证后 6 位）；
+3. 书脊朝下沿 V 型槽放到底，**一次最多 5 本**：
+
+![把书放进 V 型槽](/img/sources/tushuguan-jiehuanji/05.webp)
+
+4. 识别出所有书后点「确认」，看到「借书成功」再带走：
+
+![确认借书](/img/sources/tushuguan-jiehuanji/06.webp)
+
+![借书成功的提示](/img/sources/tushuguan-jiehuanji/07.webp)
+
+**还书**：点「还书」→ 放书 → 「确认」，**不用刷卡**。还完点「查询」确认，有异常当场去服务台，别带着书出门。
+
+![还书界面](/img/sources/tushuguan-jiehuanji/08.webp)
+
+![还书成功后的核对](/img/sources/tushuguan-jiehuanji/09.webp)
+
+**续借**：点「查询/续借」→ 刷卡输密码 → 选中要续借的书 → 「确认」。
+
+![续借界面](/img/sources/tushuguan-jiehuanji/10.webp)
+
+![机器功能与注意事项](/img/sources/tushuguan-jiehuanji/11.webp)
+
+### 查询机：全馆 27 台，找不到书就来这里
+
+分布在二楼大厅正中央，以及各书库、阅览室里。
+
+![查询机外观](/img/sources/tushuguan-chaxunji/02.webp)
+
+![查询机分布](/img/sources/tushuguan-chaxunji/03.webp)
+
+**查书四步**：
+
+1. 首页右上角输入借阅证号 `R040` + 学号，密码默认 `Tgu@` + 身份证后六位：
+
+![登录查询机](/img/sources/tushuguan-chaxunji/04.webp)
+
+2. 搜索框输书名（例："乡土中国"）点确认：
+
+![输入书名](/img/sources/tushuguan-chaxunji/05.webp)
+
+3. 在结果里点书名看详情，**记下索书号**（如 `C912.82/34`）和馆藏区：
+
+![查询结果](/img/sources/tushuguan-chaxunji/06.webp)
+
+![书目详情：索书号与馆藏位置](/img/sources/tushuguan-chaxunji/07.webp)
+
+4. 到对应借阅区，按架位号（如 029 架）取书：
+
+![按架位号找书](/img/sources/tushuguan-chaxunji/08.webp)
+
+**没有可借复本**：点「预约」再确认，等书回馆会通知。
+
+![预约图书](/img/sources/tushuguan-chaxunji/09.webp)
+
+![预约确认](/img/sources/tushuguan-chaxunji/10.webp)
+
+**查借阅记录**：点「我的账号」，看已借、借阅历史和预约状态。
+
+![我的账号](/img/sources/tushuguan-chaxunji/11.webp)
+
+![借阅历史](/img/sources/tushuguan-chaxunji/12.webp)
+
 ## 十、二 / 三 / 四层平面图（找书必备）
 
 图书馆是"东西跨度近 960 米"的长条建筑，分成 **A 区**与 **B 区**两半，中间由通道连起来。先记住这张分区表，再去看图：
@@ -222,3 +369,18 @@ jwc.tiangong.edu.cn（教务处）
 ::: info 来源与时效
 依据图书馆官网公告整理，最后核实 2026-11-29。寒暑假与考试周时间会调整，以图书馆公众号当期通知为准。<br>原文：[开馆时间](https://lib.tiangong.edu.cn/4831/list.htm)｜[借阅规则](https://lib.tiangong.edu.cn/4863/list.htm)｜[入馆注意事项](https://lib.tiangong.edu.cn/4832/list.htm)｜[校外访问](https://lib.tiangong.edu.cn/4843/list.htm)
 :::
+
+::: info 出处
+- 天津工业大学图书馆「迎新『图』攻略」系列（2024-09 ~ 2024-10）：
+  - 门禁三种打开方式：<https://mp.weixin.qq.com/s/k6yyugeG2ufGzGvmk5kNTw>
+  - 自助借还机使用指南：<https://mp.weixin.qq.com/s/wdG2zkJOe1w8EgOeQ0citg>
+  - 查询机使用指南：<https://mp.weixin.qq.com/s/7qAZVUdShg0I3Yq1-nyVdA>
+  - 座位预约使用指南：<https://mp.weixin.qq.com/s/qLh5zRnEhMcTk42OZF7qPw>（原文内嵌操作视频，需在原文观看）
+:::
+
+## 相关页面
+
+- [原文 · 座位预约](/sources/tushuguan-zuowei)
+- [原文 · 门禁三种打开方式](/sources/tushuguan-menjin)
+- [原文 · 查询机使用](/sources/tushuguan-chaxunji)
+- [原文 · 自助借还机](/sources/tushuguan-jiehuanji)

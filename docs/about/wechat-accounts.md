@@ -5,7 +5,7 @@ tags: [工具, 公众号, 导航]
 updated: 2026-12-07
 appliesTo: 2026-2027学年
 source:
-  - 天津工业大学各部门官方公众号（腾讯文档《2026新生攻略》「校园常用公众号」子表汇总）
+  - 天津工业大学各部门官方公众号（微信公开信息）
 verified: false
 ---
 
@@ -53,4 +53,3 @@ verified: false
 
 - [常用网址与电话](/about/links)
 - [缴费与绿色通道](/guide/payment)
-- [原文归档 · 校园常用公众号](/reference/校园常用公众号)

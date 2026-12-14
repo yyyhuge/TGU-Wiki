@@ -91,3 +91,7 @@ verified: true
 ::: info 来源与时效
 依据教务处[《2026-2027 学年第一学期本科教学进程简表》](https://jwc.tiangong.edu.cn/1334/list.htm)整理，最后核实 2026-11-29。校历调整以教务处最新通知为准。
 :::
+
+## 相关页面
+
+- [原文 · 寒假校园生活指南](/sources/hanjia-zhinan)
