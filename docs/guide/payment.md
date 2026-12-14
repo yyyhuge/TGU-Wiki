@@ -193,7 +193,6 @@ verified: true
 
 ![公众号缴费入口](/img/sources/jiaofei/02.webp)
 
-![公众号缴费页面](/img/sources/jiaofei/03.webp)
 
 **走法二：统一支付平台**
 
@@ -201,11 +200,9 @@ verified: true
 
 ![统一支付平台登录](/img/sources/jiaofei/04.webp)
 
-![学费缴费页面](/img/sources/jiaofei/05.webp)
 
 **改银行卡**：公众号「卡号维护」输新卡号，或统一支付平台「个人信息 → 银行卡修改」，两处改一处即可。
 
-![统一支付平台改卡号](/img/sources/jiaofei/06.webp)
 
 **开发票**：公众号「电子发票」长按保存；或「统一支付 → 菜单 → 已缴费查询」；或统一支付平台「交易查询 → 已交费信息 → 票据查询」。
 
@@ -224,11 +221,11 @@ verified: true
 - 缴错了（重复缴、缴错项目）先别自己转账"冲正"，直接打 022-83955700 找财务处处理。
 
 ::: info 出处
-- 缴费方式、发票查询与银行卡修改：天工财务《2022学年缴费指南，请查收！》<https://mp.weixin.qq.com/s/-g_eAp4S0bLWvPi6GLORCw>（[原文全文](/sources/jiaofei)）
+- 缴费方式、发票查询与银行卡修改：天工财务《2022学年缴费指南，请查收！》<https://mp.weixin.qq.com/s/-g_eAp4S0bLWvPi6GLORCw>（[原文全文](https://mp.weixin.qq.com/s/-g_eAp4S0bLWvPi6GLORCw)）
 - 各笔费用的入口与界面：见本页第七节配图，图取自入学资料印刷版本
 :::
 
 ## 相关页面
 
-- [原文 · 学年缴费指南](/sources/jiaofei)
-- [原文 · 绿色通道办理指南](/sources/lvse-tongdao)
+- [原文 · 学年缴费指南](https://mp.weixin.qq.com/s/-g_eAp4S0bLWvPi6GLORCw)
+- [原文 · 绿色通道办理指南](https://mp.weixin.qq.com/s/RxS1KpekmPFLT0OAfMmGow)

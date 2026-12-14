@@ -137,7 +137,7 @@ verified: true
 :::
 
 ::: info 出处
-- 一卡通功能与使用边界：天工财务《天工新生指南：带你了解校园一卡通》（2025-09-02）<https://mp.weixin.qq.com/s/Ba3zzzU3c5JFKUqjvqxhRQ>（[原文全文](/sources/yikatong)）
+- 一卡通功能与使用边界：天工财务《天工新生指南：带你了解校园一卡通》（2025-09-02）<https://mp.weixin.qq.com/s/Ba3zzzU3c5JFKUqjvqxhRQ>（[原文全文](https://mp.weixin.qq.com/s/Ba3zzzU3c5JFKUqjvqxhRQ)）
 - 图书馆门禁三方式：天津工业大学图书馆《迎新「图」攻略｜图书馆门禁》（2024-09-06）<https://mp.weixin.qq.com/s/k6yyugeG2ufGzGvmk5kNTw>
 :::
 
@@ -149,4 +149,4 @@ verified: true
 
 - [食堂与外卖](/life/canteen)：消费限额与圈存机位置
 - [缴费与绿色通道](/guide/payment)：学费、住宿费怎么缴
-- [原文 · 校园一卡通使用指南](/sources/yikatong)
+- [原文 · 校园一卡通使用指南](https://mp.weixin.qq.com/s/Ba3zzzU3c5JFKUqjvqxhRQ)

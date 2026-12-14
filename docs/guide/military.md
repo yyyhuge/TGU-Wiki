@@ -63,8 +63,6 @@ verified: true
 
 ![一日生活制度（原文配图）](/img/sources/junxun/09.webp)
 
-![一日生活制度续（原文配图）](/img/sources/junxun/10.webp)
-
 ## 四、训练场与纪律
 
 训练场按连队分区，最后的**拉练**会绕全校走一圈，途经泮湖、镜湖、各苑宿舍区，七个阶段依次是：出发阵地 → 染毒地带 → 信号传递 → 敌人袭扰 → 防敌侦察 → 队形变换 → 向目标前进。
@@ -86,10 +84,6 @@ verified: true
 
 ![训练场分区与纪律（原文配图）](/img/sources/junxun/11.webp)
 
-![训练场纪律（原文配图）](/img/sources/junxun/13.webp)
-
-![安全提示（原文配图）](/img/sources/junxun/14.webp)
-
 ## 五、练什么
 
 - **日常科目**：基础队列动作、战术匍匐卧倒、格斗/军体拳、刺杀操、匕首术；
@@ -104,7 +98,6 @@ verified: true
 ![军训原文配图](/img/sources/junxun/21.webp)
 ![军训原文配图](/img/sources/junxun/22.webp)
 ![军训原文配图](/img/sources/junxun/23.webp)
-![军训原文配图](/img/sources/junxun/24.webp)
 
 ## 六、自己要备的东西
 
@@ -131,13 +124,11 @@ verified: true
 
 ![训练与休息（原文配图）](/img/sources/junxun/34.webp)
 
-![军训寄语（原文配图）](/img/sources/junxun/35.webp)
-
 ::: info 出处
 - 来源：天津工业大学人民武装部，经「天工学工」发布
 - 发布时间：2026-08-28
 - 原文链接：<https://mp.weixin.qq.com/s/2Zqmc736dgOMGVZK9kihDg>
-- 原文全文（含 37 张配图）：[2026级TGUer速看！军训最全指南请查收](/sources/junxun)
+- 原文全文（含 37 张配图）：[2026级TGUer速看！军训最全指南请查收](https://mp.weixin.qq.com/s/2Zqmc736dgOMGVZK9kihDg)
 :::
 
 ## 相关页面

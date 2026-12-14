@@ -101,8 +101,8 @@ verified: false
 
 ::: info 出处
 - 来源：天津工业大学毕业生就业指导中心（经就业服务平台发布）
-- 《毕业季｜天工大最全离校指南》2018-06-22：<https://mp.weixin.qq.com/s/3ylEhigLtD8k7VALUMXPEQ>（原文全文：[毕业季｜天工大最全离校指南](/sources/lixiao-zhinan)）
-- 《就业系统｜学生使用手册》2018-04-02：<https://mp.weixin.qq.com/s/S-CB0SeQRk00q-s2Ytd6RQ>（原文全文：[就业系统学生使用手册](/sources/jiuye-xitong)）
+- 《毕业季｜天工大最全离校指南》2018-06-22：<https://mp.weixin.qq.com/s/3ylEhigLtD8k7VALUMXPEQ>（原文全文：[毕业季｜天工大最全离校指南](https://mp.weixin.qq.com/s/3ylEhigLtD8k7VALUMXPEQ)）
+- 《就业系统｜学生使用手册》2018-04-02：<https://mp.weixin.qq.com/s/S-CB0SeQRk00q-s2Ytd6RQ>（原文全文：[就业系统学生使用手册](https://mp.weixin.qq.com/s/S-CB0SeQRk00q-s2Ytd6RQ)）
 - 两篇均为早年口径，**系统入口与部门电话以当年通知为准**；就业数据见[就业与升学](/growth/employment)。
 :::
 

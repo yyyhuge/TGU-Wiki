@@ -94,4 +94,4 @@ verified: true
 
 ## 相关页面
 
-- [原文 · 寒假校园生活指南](/sources/hanjia-zhinan)
+- [原文 · 寒假校园生活指南](https://mp.weixin.qq.com/s/uLrWdsyh5buIFs5JWuxNrQ)

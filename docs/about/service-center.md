@@ -66,18 +66,6 @@ verified: false
 
 用印申请在 OA 里就能提交，线上办完再来窗口取证：
 
-![OA 用印申请入口](/img/sources/chuangkou-1/05.webp)
-
-![用印申请填报](/img/sources/chuangkou-1/06.webp)
-
-![审批流程](/img/sources/chuangkou-1/07.webp)
-
-![用印材料要求](/img/sources/chuangkou-1/08.webp)
-
-![窗口审核与盖章](/img/sources/chuangkou-1/09.webp)
-
-![常见问题](/img/sources/chuangkou-1/10.webp)
-
 ### 4 号窗口：工业技术研究院
 
 做**横向项目与成果转化项目的登记盖章**，以及**知识产权（专利、软著）咨询**——专利软著也可以直接打 83955388，或关注「天工工研」公众号看流程；业务已在「工研系统」上线。
@@ -88,21 +76,11 @@ verified: false
 
 办**资产登记审核**（固定资产、软件等无形资产；低值耐用品与易耗品）、**采购计划提交**。资产分类有明确金额线：单价 1000 元以上且用满 1 年的仪器设备、单价 1000 元以上的家具算固定资产；1000 元以下 500 元以上的设备算低值耐用品；用不到 1 年的算易耗品。
 
-![7 号窗口位置与联系方式](/img/sources/chuangkou-7/04.webp)
-
 线上从信息门户进「国资平台」：
 
 ![门户里的国资平台入口](/img/sources/chuangkou-7/06.webp)
 
 ![国资综合服务平台](/img/sources/chuangkou-7/07.webp)
-
-![平台功能菜单](/img/sources/chuangkou-7/08.webp)
-
-![窗口业务清单](/img/sources/chuangkou-7/09.webp)
-
-![资产登记与采购计划](/img/sources/chuangkou-7/10.webp)
-
-![办理要点](/img/sources/chuangkou-7/11.webp)
 
 ::: tip 线上先查，线下少跑
 「天工师生服务中心」服务号把每个窗口能办什么、要带什么材料、怎么办都做成了图文；自助打印（成绩单、在读证明）、自助补卡、社保查询也各有设备指引。办事前先翻一遍，比到现场问快得多。
@@ -120,7 +98,7 @@ verified: false
 
 - [校园一卡通](/life/card)：挂失补卡与密码规则
 - [常用网址与电话](/about/links)：全校 24 小时热线
-- [原文 · 师生服务中心服务号](/sources/shisheng-fuwu)
-- [原文 · 1 号窗口](/sources/chuangkou-1)
-- [原文 · 4 号窗口](/sources/chuangkou-4)
-- [原文 · 7 号窗口](/sources/chuangkou-7)
+- [原文 · 师生服务中心服务号](https://mp.weixin.qq.com/s/vxkAq7n_UA0WyGNHG78BGw)
+- [原文 · 1 号窗口](https://mp.weixin.qq.com/s/umJVamEdd0cN4_BO4gu8FQ)
+- [原文 · 4 号窗口](https://mp.weixin.qq.com/s/06C2GmzZD_Gg1GqYMBvlQQ)
+- [原文 · 7 号窗口](https://mp.weixin.qq.com/s/gpv-SpTLTROZgnMR9YgOBA)

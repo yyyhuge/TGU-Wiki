@@ -83,10 +83,6 @@ verified: false
 
 ## 五、荣誉体系全景（原文配图）
 
-![国家级 / 市级 / 校级 / 社会捐赠四类奖励总览](/img/sources/pingjiang-pingyou/01.webp)
-
-![评选节奏与申报入口](/img/sources/pingjiang-pingyou/02.webp)
-
 ## 六、想拿奖，按这个顺序做
 
 1. **先把平均学分绩拉起来**——国奖、市奖、校长奖学金第一道门槛都是成绩排名；

@@ -12,7 +12,7 @@ source:
 这是《天津工业大学本科生学生手册（2026 年）》的**全文录入**，按原有篇目拆分。
 条款原文照录，只做了段落与表格的结构化处理，便于站内搜索与引用。
 
-[下载原版 Word](/files/tgu-2026-undergraduate-handbook.docx)（339 KB，用于打印或原文核对）
+<a href="/files/tgu-2026-undergraduate-handbook.docx" download>下载原版 Word</a>（339 KB，用于打印或原文核对）
 
 ::: warning 以正式文本为准
 本页由 Word 版手册自动转换，可能存在编号错位或表格错行。涉及处分、学位、收费等重大事项，

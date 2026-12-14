@@ -147,5 +147,5 @@ verified: true
 ## 相关页面
 
 - [毕业与离校](/growth/graduation)：就业系统填报、报到证与档案
-- [原文 · 就业系统使用手册](/sources/jiuye-xitong)
-- [原文 · 离校指南](/sources/lixiao-zhinan)
+- [原文 · 就业系统使用手册](https://mp.weixin.qq.com/s/S-CB0SeQRk00q-s2Ytd6RQ)
+- [原文 · 离校指南](https://mp.weixin.qq.com/s/3ylEhigLtD8k7VALUMXPEQ)

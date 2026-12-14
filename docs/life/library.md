@@ -288,9 +288,9 @@ jwc.tiangong.edu.cn（教务处）
 
 ## 相关页面
 
-- [原文 · 门禁三种打开方式](/sources/tushuguan-menjin)
-- [原文 · 自助借还机](/sources/tushuguan-jiehuanji)
-- [原文 · 查询机使用](/sources/tushuguan-chaxunji)
-- [原文 · 座位预约](/sources/tushuguan-zuowei)
+- [原文 · 门禁三种打开方式](https://mp.weixin.qq.com/s/k6yyugeG2ufGzGvmk5kNTw)
+- [原文 · 自助借还机](https://mp.weixin.qq.com/s/wdG2zkJOe1w8EgOeQ0citg)
+- [原文 · 查询机使用](https://mp.weixin.qq.com/s/7qAZVUdShg0I3Yq1-nyVdA)
+- [原文 · 座位预约](https://mp.weixin.qq.com/s/qLh5zRnEhMcTk42OZF7qPw)
 - [自习与空教室](/life/self-study)：宿舍自习室与空教室补充
 - [校园网与信息化服务](/life/network)：校外访问要用的 VPN

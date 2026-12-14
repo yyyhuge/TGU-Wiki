@@ -131,10 +131,10 @@ U 净、菜鸟等需要登录学校预留的手机号或学号，装完先在校
 - [到校交通](/guide/transport) ｜ [宿舍与入住](/guide/dorm) ｜ [缴费与绿色通道](/guide/payment) ｜ [新生防骗清单](/guide/anti-fraud)
 - [新生闯关攻略](/guide/freshman-quest)：七关走完报到流程（含物品清单、接站、报到点）
 - [军训](/guide/military)：时间、服装点位、一日作息
-- [原文 · 军训指南](/sources/junxun)
-- [原文 · 新生速通攻略](/sources/sutong)
-- [原文 · 入校不迷路](/sources/ruxiao-bumilu)
-- [原文 · 到校与校园生活指南](/sources/daoxiao-shenghuo)
+- [原文 · 军训指南](https://mp.weixin.qq.com/s/2Zqmc736dgOMGVZK9kihDg)
+- [原文 · 新生速通攻略](https://mp.weixin.qq.com/s/jZMBsUggOZtTf9iZODmMwQ)
+- [原文 · 入校不迷路](https://mp.weixin.qq.com/s/eux3OjFfVB9zaSjX2KWrnA?scene=1)
+- [原文 · 到校与校园生活指南](https://mp.weixin.qq.com/s/R_FrlvItwJyloW-Z8dvK9w)
 
 ## 八、迎新系统怎么用（8 月 24 日开放）
 

@@ -18,7 +18,7 @@ verified: true
 |---|---|
 | 早餐 | 7:00 — 9:00 |
 | 午餐 | 10:30 — 13:00 |
-| 晚餐 | 17:00 — 19:00 |
+| 晚餐 | 17:00 — 19:30 |
 
 各餐厅略有出入，但 13:00 之后热菜基本就收了，**别踩着点去**。
 
@@ -131,7 +131,6 @@ verified: true
 
 手工宽面 + 慢炖骨汤，中原口味，冬天最合适。
 
-![西苑食堂窗口实拍](/img/sources/meishi/19.webp)
 
 ![西苑食堂窗口实拍](/img/sources/meishi/20.webp)
 
@@ -201,7 +200,7 @@ verified: true
 :::
 
 ::: info 出处
-- 各食堂楼层与窗口：天工学工《叮！快来查收你的校园美食指南》（后勤管理处供稿，2024-09-16）<https://mp.weixin.qq.com/s/YmQyqdkBrBsHxrrjwmCQ7Q>（[原文全文](/sources/meishi)）
+- 各食堂楼层与窗口：天工学工《叮！快来查收你的校园美食指南》（后勤管理处供稿，2024-09-16）<https://mp.weixin.qq.com/s/YmQyqdkBrBsHxrrjwmCQ7Q>（[原文全文](https://mp.weixin.qq.com/s/YmQyqdkBrBsHxrrjwmCQ7Q)）
 :::
 
 ::: info 来源与时效
@@ -210,4 +209,4 @@ verified: true
 
 ## 相关页面
 
-- [原文 · 校园美食指南](/sources/meishi)
+- [原文 · 校园美食指南](https://mp.weixin.qq.com/s/YmQyqdkBrBsHxrrjwmCQ7Q)

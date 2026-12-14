@@ -171,19 +171,11 @@ verified: true
 
 报到那几天只有几个门口能进人、进车，走错要绕一大圈。
 
-![各校门位置总览](/img/sources/ruxiao-bumilu/05.webp)
+![校门实景](/img/sources/ruxiao-bumilu/06.webp)
 
-![校门开放情况](/img/sources/ruxiao-bumilu/06.webp)
+**机动车**：迎新期间东门、北 1 门可进车，**学生公寓园区内禁止车辆进入**，车停在教学区一侧再步行。
 
-![东门实景](/img/sources/ruxiao-bumilu/08.webp)
-
-![北门（东北门）实景](/img/sources/ruxiao-bumilu/09.webp)
-
-![西门实景](/img/sources/ruxiao-bumilu/10.webp)
-
-![北 1 门（西北门）实景](/img/sources/ruxiao-bumilu/11.webp)
-
-![机动车入校路线](/img/sources/ruxiao-bumilu/12.webp)
+![天津轨道交通线网图：大学城站是 3 号线西南端终点](/img/sources/ruxiao-bumilu/12.webp)
 
 进校之后还有一截：校园车往返各楼栋，共享单车适合短途。
 

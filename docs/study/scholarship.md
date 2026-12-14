@@ -111,4 +111,4 @@ verified: true
 
 ## 相关页面
 
-- [原文 · 评奖评优体系](/sources/pingjiang-pingyou)
+- [原文 · 评奖评优体系](https://mp.weixin.qq.com/s/KtLSFkhf6d4g2mtU1t73vQ)

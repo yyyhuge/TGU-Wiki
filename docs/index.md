@@ -29,10 +29,10 @@ features:
     details: 选课四个阶段、学分绩换算公式、转专业硬门槛、考试与重修规则。
     link: /study/gpa
     linkText: 看学业指南
-  - title: 原文都收进来了
-    details: 学校各部门公众号与网信办官网 29 篇原文，文字照录、图片本地化，每篇都标了公众号与原文链接。
-    link: /sources/
-    linkText: 看原文收录
+  - title: 校门实景与操作截图
+    details: 图书馆借还机、迎新系统、缴费、门户、VPN 的每一步都有截图，照着点就行。
+    link: /life/library
+    linkText: 看图书馆
   - title: 成长不止绩点
     details: 67 个社团怎么挑、三下乡与大创的时间线、各学院对口的学科竞赛。
     link: /growth/clubs

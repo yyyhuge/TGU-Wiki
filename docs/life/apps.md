@@ -173,8 +173,8 @@ verified: false
 - [缴费与绿色通道](/guide/payment)：学费标准与扣款时间线
 - [图书馆与自习](/life/library)：座位预约与借阅
 - [校园通行与认路](/guide/transport)：楼栋、苑区、校内交通
-- [原文 · 校园 VPN 使用指南](/sources/vpn)
-- [原文 · 信息门户新生须知](/sources/menhu-xuzhi)
+- [原文 · 校园 VPN 使用指南](https://mp.weixin.qq.com/s/uGTGdJLYJxgmy0W34CHHSg)
+- [原文 · 信息门户新生须知](https://nic.tiangong.edu.cn/2025/0824/c231a107549/page.htm)
 
 ::: info 来源与时效
 依据学校官方发布与公开资料整理，最后核实 2026-12-14。以学校最新通知为准。

@@ -239,12 +239,12 @@ verified: true
 
 
 ::: info 出处
-- 24 小时热线与各部门监督电话：天工学工《有困难、有意见、有建议，这些电话请牢记！》（2024-09-06）<https://mp.weixin.qq.com/s/uVHBzkLubrcGJDaVzkVsUQ>（[原文全文](/sources/fuwu-dianhua)）
-- 教务处各科室电话与咨询渠道：天工教务《教务处咨询方式一览》（2026-07-02）<https://mp.weixin.qq.com/s/rCWQdWgKF46eaERJhUIs_A>（[原文全文](/sources/jwc-zixun)）
+- 24 小时热线与各部门监督电话：天工学工《有困难、有意见、有建议，这些电话请牢记！》（2024-09-06）<https://mp.weixin.qq.com/s/uVHBzkLubrcGJDaVzkVsUQ>（[原文全文](https://mp.weixin.qq.com/s/uVHBzkLubrcGJDaVzkVsUQ)）
+- 教务处各科室电话与咨询渠道：天工教务《教务处咨询方式一览》（2026-07-02）<https://mp.weixin.qq.com/s/rCWQdWgKF46eaERJhUIs_A>（[原文全文](https://mp.weixin.qq.com/s/rCWQdWgKF46eaERJhUIs_A)）
 - 其余网址依据学校官网各部门页面整理，最后核实 2026-12-13。电话号码如变更以官网为准。
 :::
 
 ## 相关页面
 
-- [原文 · 常用服务电话](/sources/fuwu-dianhua)
-- [原文 · 教务处咨询方式](/sources/jwc-zixun)
+- [原文 · 常用服务电话](https://mp.weixin.qq.com/s/uVHBzkLubrcGJDaVzkVsUQ)
+- [原文 · 教务处咨询方式](https://mp.weixin.qq.com/s/rCWQdWgKF46eaERJhUIs_A)

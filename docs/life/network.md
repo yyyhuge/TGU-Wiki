@@ -40,8 +40,6 @@ verified: true
 2. **没绑过**：去**师生服务中心**，在自助打印机上点右上角「重置密码」，当场能改；
 3. **还是不行**：找网信办信息应用科，**022-83955509**。
 
-![统一身份认证「忘记密码」入口](/img/sources/menhu-xuzhi/03.webp)
-
 没绑手机时走线下：师生服务中心自助打印机右上角「重置密码」，三步搞定。
 
 ![自助打印机重置密码](/img/sources/mima-zhongzhi/01.webp)
@@ -74,8 +72,6 @@ verified: true
 ![客户端下载页](/img/sources/vpn-shouce/03.webp)
 
 ![选择系统版本](/img/sources/vpn-shouce/04.webp)
-
-![客户端连接界面](/img/sources/vpn-shouce/05.webp)
 
 什么时候用 VPN：校外查知网/万方、进教务系统、访问只有校内网才能开的系统（比如大创的实践教学管理平台）。校内网不需要连。
 

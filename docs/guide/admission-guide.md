@@ -12,7 +12,7 @@ note: 原 PDF 为整页设计稿，站内按页转成图片展示；文字不可
 
 招生办发布的报考指南是整页设计的图文手册，没有文字层。这里按页原样收录，方便手机端翻阅；需要引用或打印，用下面的原文件下载。
 
-[下载原版 PDF](/files/tgu-2026-admission-guide.pdf)（3 MB，共 8 页）
+<a href="/files/tgu-2026-admission-guide.pdf" download>下载原版 PDF</a>（3 MB，共 8 页）
 
 ::: tip 想要能搜索的文字版
 招生章程、分省计划、专业学费等可检索信息，见[招生与就业入口](/guide/admission) 与 [缴费与绿色通道](/guide/payment)。

@@ -226,9 +226,9 @@ verified: true
 要问路时报**苑区 + 楼号 + 区**就够了，例如"东苑东三楼 B 区"。
 
 ::: info 来源与时效
-价格与规则依据学校公寓管理规定及「天工学工」新生指南整理，最后核实 2026-12-13。空调租金、电费单价按学年可能调整，以「雅汇校园」公示为准。<br>空调故障处置与报修流程来自雅汇校园《2024 夏季空调使用指南》：<https://mp.weixin.qq.com/s/CzN2UiS3B_e0ygIsUt2mpA>（[原文全文](/sources/kongtiao)）。
+价格与规则依据学校公寓管理规定及「天工学工」新生指南整理，最后核实 2026-12-13。空调租金、电费单价按学年可能调整，以「雅汇校园」公示为准。<br>空调故障处置与报修流程来自雅汇校园《2024 夏季空调使用指南》：<https://mp.weixin.qq.com/s/CzN2UiS3B_e0ygIsUt2mpA>（[原文全文](https://mp.weixin.qq.com/s/CzN2UiS3B_e0ygIsUt2mpA)）。
 :::
 
 ## 相关页面
 
-- [原文 · 夏季空调使用指南](/sources/kongtiao)
+- [原文 · 夏季空调使用指南](https://mp.weixin.qq.com/s/CzN2UiS3B_e0ygIsUt2mpA)

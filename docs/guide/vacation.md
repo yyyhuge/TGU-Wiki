@@ -96,7 +96,7 @@ verified: true
 - 来源：天津工业大学校长办公室、后勤管理处，经「天工学工」发布
 - 发布时间：2026-01-26
 - 原文链接：<https://mp.weixin.qq.com/s/uLrWdsyh5buIFs5JWuxNrQ>
-- 原文全文（含各部门值班表配图）：[@TGUer | 寒假校园生活指南](/sources/hanjia-zhinan)
+- 原文全文（含各部门值班表配图）：[@TGUer | 寒假校园生活指南](https://mp.weixin.qq.com/s/uLrWdsyh5buIFs5JWuxNrQ)
 :::
 
 ## 相关页面
