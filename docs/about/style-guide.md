@@ -54,7 +54,7 @@ verified: false              # 是否经板块编辑核实
 
 - 格式 WebP，宽 ≤1200px，单图 ≤200KB；
 - 存放 `docs/public/img/<栏目>/<slug>-<序号>.webp`；
-- 必须写 alt：`![食堂楼层分布示意](/img/life/canteen-1.webp)`；
+- 必须写 alt：`![食堂楼层分布示意](/img/life/xxx.webp)`；
 - **禁止**外链微信图片（有防盗链，三个月后必挂）；
 - **禁止**截图中出现学号、姓名、手机号、宿舍门牌。
 

@@ -84,7 +84,7 @@ const note = computed<string>(() => String(frontmatter.value.note ?? ''))
     <p v-if="note" class="meta-note">{{ note }}</p>
 
     <p class="meta-edit">
-      <a :href="`https://github.com/yyyhuge/tiangong-wiki/edit/main/docs/${page.relativePath}`" target="_blank" rel="noreferrer">
+      <a :href="`https://github.com/yyyhuge/TGU-Wiki/edit/main/docs/${page.relativePath}`" target="_blank" rel="noreferrer">
         发现错误？直接改这一页
       </a>
     </p>

@@ -258,44 +258,63 @@ export default defineConfig({
     sidebar: {
       '/guide/': [
         {
-          text: '入学 · 新生',
+          text: '入学 · 按时间顺序',
           items: [
-            { text: '报到流程与材料', link: '/guide/checkin' },
-            { text: '到校交通', link: '/guide/transport' },
-            { text: '宿舍与入住', link: '/guide/dorm' },
-            { text: '缴费与绿色通道', link: '/guide/payment' },
-            { text: '行李与物品清单', link: '/guide/packing' },
+            { text: '① 报到流程与材料', link: '/guide/checkin' },
+            { text: '② 行李与物品清单', link: '/guide/packing' },
+            { text: '③ 到校交通', link: '/guide/transport' },
+            { text: '④ 宿舍与入住', link: '/guide/dorm' },
+            { text: '⑤ 缴费与绿色通道', link: '/guide/payment' },
+            { text: '⑥ 军训', link: '/guide/military' },
+            { text: '全景：新生闯关攻略', link: '/guide/freshman-quest' },
             { text: '校历与时间节点', link: '/guide/calendar' },
-            { text: '招生与就业入口', link: '/guide/admission' },
-            { text: '2026 报考指南（原版）', link: '/guide/admission-guide' },
-            { text: '2025 入学手册（全文）', link: '/guide/enrollment-handbook' },
-            { text: '新生防骗清单', link: '/guide/anti-fraud' },
-            { text: '新生闯关攻略', link: '/guide/freshman-quest' },
-            { text: '军训', link: '/guide/military' },
-            { text: '寒暑假与留校', link: '/guide/vacation' },
+            { text: '寒暑假与留校', link: '/guide/vacation' }
           ]
         },
         {
-          text: '延伸阅读',
+          text: '安全与身心',
           collapsed: true,
-          items: [{ text: '心理健康与求助', link: '/guide/mental-health' }]
+          items: [
+            { text: '新生防骗清单', link: '/guide/anti-fraud' },
+            { text: '心理健康与求助', link: '/guide/mental-health' }
+          ]
+        },
+        {
+          text: '参考资料（官方原版）',
+          collapsed: true,
+          items: [
+            { text: '招生与就业入口', link: '/guide/admission' },
+            { text: '2026 报考指南（原版）', link: '/guide/admission-guide' },
+            { text: '2025 入学手册（全文）', link: '/guide/enrollment-handbook' }
+          ]
         }
       ],
       '/life/': [
         {
-          text: '校园生活',
+          text: '吃住用',
           items: [
             { text: '食堂', link: '/life/canteen' },
             { text: '快递与驿站', link: '/life/express' },
             { text: '校园一卡通', link: '/life/card' },
+            { text: '底商与服务网点', link: '/life/shops' },
+            { text: '医疗与医保', link: '/life/health' }
+          ]
+        },
+        {
+          text: '学习与运动',
+          items: [
             { text: '图书馆与自习', link: '/life/library' },
             { text: '自习与空教室', link: '/life/self-study' },
             { text: '体育场馆', link: '/life/sports' },
-            { text: '阳光跑（闪动校园）', link: '/life/running' },
-            { text: '医疗与医保', link: '/life/health' },
-            { text: '底商与服务网点', link: '/life/shops' },
+            { text: '阳光跑（闪动校园）', link: '/life/running' }
+          ]
+        },
+        {
+          text: '账号与网络',
+          collapsed: true,
+          items: [
             { text: '常用软件与账号', link: '/life/apps' },
-            { text: '校园网与信息化服务', link: '/life/network' },
+            { text: '校园网与信息化服务', link: '/life/network' }
           ]
         },
         {
@@ -306,22 +325,38 @@ export default defineConfig({
       ],
       '/study/': [
         {
-          text: '学业',
+          text: '选课与课程',
           items: [
             { text: '学院与专业', link: '/study/colleges' },
             { text: '培养方案与课程结构', link: '/study/programs' },
             { text: '选课与培养方案', link: '/study/course' },
             { text: '选课系统使用攻略', link: '/study/selection-guide' },
-            { text: '超星泛雅 / 学习通', link: '/study/chaoxing' },
+            { text: '超星泛雅 / 学习通', link: '/study/chaoxing' }
+          ]
+        },
+        {
+          text: '成绩与考试',
+          items: [
             { text: '学分绩与绩点', link: '/study/gpa' },
             { text: '考试 · 补考 · 重修', link: '/study/exam' },
             { text: '学籍与异动', link: '/study/status' },
-            { text: '转专业与辅修', link: '/study/transfer' },
-            { text: '转专业接收名额', link: '/study/transfer-quota' },
-            { text: '纪律与处分', link: '/study/discipline' },
+            { text: '纪律与处分', link: '/study/discipline' }
+          ]
+        },
+        {
+          text: '奖助与荣誉',
+          items: [
             { text: '奖助学金与综测', link: '/study/scholarship' },
             { text: '综测与德育评价', link: '/study/evaluation' },
-            { text: '学生荣誉体系', link: '/study/honors' },
+            { text: '学生荣誉体系', link: '/study/honors' }
+          ]
+        },
+        {
+          text: '发展方向',
+          collapsed: true,
+          items: [
+            { text: '转专业与辅修', link: '/study/transfer' },
+            { text: '转专业接收名额', link: '/study/transfer-quota' },
             { text: '学科竞赛目录', link: '/study/competitions' }
           ]
         },
@@ -333,16 +368,26 @@ export default defineConfig({
       ],
       '/growth/': [
         {
-          text: '成长',
+          text: '社团与活动',
           items: [
             { text: '学生组织与社团', link: '/growth/clubs' },
             { text: '注册社团名录', link: '/growth/clubs-directory' },
-            { text: '校园特色活动', link: '/growth/activities' },
+            { text: '校园特色活动', link: '/growth/activities' }
+          ]
+        },
+        {
+          text: '实践与项目',
+          items: [
             { text: '特色培养项目', link: '/growth/honors-programs' },
             { text: '实践与竞赛', link: '/growth/practice' },
             { text: '三下乡社会实践', link: '/growth/practice#一、暑期-三下乡-社会实践' },
             { text: '大学生创新创业训练计划', link: '/growth/practice#二、大学生创新创业训练计划-大创' },
-            { text: '中国国际大学生创新大赛', link: '/growth/practice#三、中国国际大学生创新大赛' },
+            { text: '中国国际大学生创新大赛', link: '/growth/practice#三、中国国际大学生创新大赛' }
+          ]
+        },
+        {
+          text: '资助与出路',
+          items: [
             { text: '资助与助学', link: '/growth/aid' },
             { text: '就业与升学', link: '/growth/employment' },
             { text: '毕业与离校', link: '/growth/graduation' }

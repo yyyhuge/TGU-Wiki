@@ -32,7 +32,7 @@ verified: true
 不用装软件，手机浏览器也能改。
 
 1. 打开 `app.pagescms.org`，用 GitHub 账号登录（没有就免费注册一个）；
-2. 首次进入会让你选仓库，选 `tiangong-wiki`；
+2. 首次进入会让你选仓库，选 `TGU-Wiki`（yyyhuge/TGU-Wiki）；
 3. 左侧选栏目（入学 / 校园生活 / 学业 / 关于本站），点开要改的页面；
 4. 改标题、摘要、正文；
 5. 点 Save —— 会自动提交到仓库，CI 构建后 1～2 分钟上线。
@@ -48,8 +48,8 @@ verified: true
 ## 方式三：本地开发
 
 ```bash
-git clone <仓库地址>
-cd tiangong-wiki
+git clone https://github.com/yyyhuge/TGU-Wiki.git
+cd TGU-Wiki
 npm ci
 npm run dev      # 本地预览 http://localhost:5173
 ```
