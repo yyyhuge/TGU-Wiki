@@ -2,7 +2,7 @@
 title: 写作规范
 description: 页面结构、Frontmatter 字段与措辞规范
 tags: [关于, 规范]
-updated: 2026-11-29
+updated: 2026-12-22
 source:
   - 本站编辑组
 verified: true
@@ -60,8 +60,14 @@ verified: false              # 是否经板块编辑核实
 
 ## 五、提交前自检
 
-- ☐ 本地 `pnpm dev` 打开无排版错乱
+- ☐ 本地 `npm run dev` 打开无排版错乱
 - ☐ 手机宽度下表格可横向滚动
 - ☐ 内部链接全部可点（构建会检查死链）
 - ☐ `updated` 是今天
 - ☐ 政策类内容有 `source`
+
+## 相关页面
+
+- [贡献指南](/about/contributing)：三种参与方式与流程
+- [更新日志](/about/changelog)：站点结构与内容的变更记录
+- [免责声明](/about/disclaimer)：非官方立场与版权说明

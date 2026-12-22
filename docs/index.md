@@ -17,26 +17,36 @@ hero:
       link: /about/links
 
 features:
-  - title: 入学第一站
+  - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>'
+    title: 入学第一站
     details: 报到日期与材料、五个枢纽怎么换乘、行李寄到哪、报到当天走哪条动线。
     link: /guide/checkin
     linkText: 看报到指南
-  - title: 吃住行不掉坑
+  - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M8.5 7c0-1 .5-1.6 1-2.2M12 7c0-1 .5-1.6 1-2.2M15.5 7c0-1 .5-1.6 1-2.2"/><path d="M12 19v2M8.5 21h7"/></svg>'
+    title: 吃住行不掉坑
     details: 七个食堂的楼层与品类、快递点真实位置、空调怎么租、游泳馆多少钱。
     link: /life/canteen
     linkText: 看生活指南
-  - title: 学业有据可查
+  - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>'
+    title: 学业有据可查
     details: 选课四个阶段、学分绩换算公式、转专业硬门槛、考试与重修规则。
     link: /study/gpa
     linkText: 看学业指南
-  - title: 校门实景与操作截图
-    details: 图书馆借还机、迎新系统、缴费、门户、VPN 的每一步都有截图，照着点就行。
-    link: /life/library
-    linkText: 看图书馆
-  - title: 成长不止绩点
+  - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7Z"/><path d="M12 14c0-3-2-5-6-5 0 3 2 5 6 5Z"/></svg>'
+    title: 成长不止绩点
     details: 67 个社团怎么挑、三下乡与大创的时间线、各学院对口的学科竞赛。
     link: /growth/clubs
     linkText: 看成长指南
+  - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h6"/></svg>'
+    title: 学生手册原文
+    details: 35 篇规章制度按原篇目全文收录，学籍、考核、资助、处分条款站内可直接搜。
+    link: /handbook/
+    linkText: 查手册原文
+  - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 16-4.5-4.5L7 21"/></svg>'
+    title: 校门实景与操作截图
+    details: 图书馆借还机、迎新系统、缴费、门户、VPN 的每一步都有截图，照着点就行。
+    link: /life/library
+    linkText: 看图书馆
 ---
 
 ::: warning 非官方声明

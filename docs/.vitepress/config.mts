@@ -57,6 +57,17 @@ export default defineConfig({
   // public/files 下是 docx/pdf 等原文件下载，不是站点页面，不参与死链检查
   ignoreDeadLinks: [/^\/files\//],
 
+  markdown: {
+    // 正文图片默认懒加载，长图文页首屏更快
+    image: { lazyLoading: true },
+    config(md) {
+      // 给表格套一层可横向滚动的容器：宽表在手机上不撑破页面，窄表铺满版心
+      md.renderer.rules.table_open = () =>
+        '<div class="table-wrap" tabindex="0"><table>\n'
+      md.renderer.rules.table_close = () => '</table></div>\n'
+    }
+  },
+
   // 只有配置了正式域名才生成 sitemap，避免产出指向 localhost 的死链
   ...(SITE_URL ? { sitemap: { hostname: SITE_URL } } : {}),
 
@@ -236,16 +247,26 @@ export default defineConfig({
     logo: { light: '/logo.png', dark: '/logo-badge.png', alt: '天津工业大学校标' },
     siteTitle: SITE_NAME,
 
+    // 顶栏：五个内容板块 + 「常用信息」「参与」两个分组，GitHub 入口放右侧图标
     nav: [
-      { text: '入学', link: '/guide/checkin', activeMatch: '/guide/' },
-      { text: '生活', link: '/life/canteen', activeMatch: '/life/' },
-      { text: '学业', link: '/study/course', activeMatch: '/study/' },
-      { text: '成长', link: '/growth/clubs', activeMatch: '/growth/' },
-      { text: '手册', link: '/handbook/', activeMatch: '/handbook/' },
-      { text: '常用信息', link: '/about/links', activeMatch: '/about/links' },
-      { text: '友链', link: '/about/friends', activeMatch: '/about/friends' },
+      { text: '入学', link: '/guide/checkin', activeMatch: '^/guide/' },
+      { text: '生活', link: '/life/canteen', activeMatch: '^/life/' },
+      { text: '学业', link: '/study/course', activeMatch: '^/study/' },
+      { text: '成长', link: '/growth/clubs', activeMatch: '^/growth/' },
+      { text: '手册', link: '/handbook/', activeMatch: '^/handbook/' },
+      {
+        text: '常用信息',
+        activeMatch: '^/about/(links|service-center|wechat-accounts|friends)',
+        items: [
+          { text: '常用网址与电话', link: '/about/links' },
+          { text: '师生服务中心', link: '/about/service-center' },
+          { text: '常用公众号', link: '/about/wechat-accounts' },
+          { text: '友链 · 高校 Wiki', link: '/about/friends' }
+        ]
+      },
       {
         text: '参与',
+        activeMatch: '^/about/(contributing|style-guide|disclaimer|changelog|handbook)',
         items: [
           { text: '贡献指南', link: '/about/contributing' },
           { text: '写作规范', link: '/about/style-guide' },
@@ -254,6 +275,26 @@ export default defineConfig({
         ]
       }
     ],
+
+    socialLinks: [
+      {
+        icon: {
+          // 内联 GitHub 图标，避免运行时请求 api.iconify.design
+          svg: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.17 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>'
+        },
+        link: 'https://github.com/yyyhuge/TGU-Wiki',
+        ariaLabel: 'GitHub 仓库'
+      }
+    ],
+
+    externalLinkIcon: true,
+
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '回到顶部',
+    langMenuLabel: '切换语言',
+    skipToContentLabel: '跳到正文',
 
     sidebar: {
       '/guide/': [
@@ -273,7 +314,6 @@ export default defineConfig({
         },
         {
           text: '安全与身心',
-          collapsed: true,
           items: [
             { text: '新生防骗清单', link: '/guide/anti-fraud' },
             { text: '心理健康与求助', link: '/guide/mental-health' }
@@ -281,7 +321,6 @@ export default defineConfig({
         },
         {
           text: '参考资料（官方原版）',
-          collapsed: true,
           items: [
             { text: '招生与就业入口', link: '/guide/admission' },
             { text: '2026 报考指南（原版）', link: '/guide/admission-guide' },
@@ -306,12 +345,12 @@ export default defineConfig({
             { text: '图书馆与自习', link: '/life/library' },
             { text: '自习与空教室', link: '/life/self-study' },
             { text: '体育场馆', link: '/life/sports' },
-            { text: '阳光跑（闪动校园）', link: '/life/running' }
+            { text: '阳光跑（闪动校园）', link: '/life/running' },
+            { text: '体育课免修申请', link: '/life/pe-exemption' }
           ]
         },
         {
           text: '账号与网络',
-          collapsed: true,
           items: [
             { text: '常用软件与账号', link: '/life/apps' },
             { text: '校园网与信息化服务', link: '/life/network' }
@@ -319,7 +358,6 @@ export default defineConfig({
         },
         {
           text: '延伸阅读',
-          collapsed: true,
           items: [{ text: '心理健康与求助', link: '/guide/mental-health' }]
         }
       ],
@@ -353,7 +391,6 @@ export default defineConfig({
         },
         {
           text: '发展方向',
-          collapsed: true,
           items: [
             { text: '转专业与辅修', link: '/study/transfer' },
             { text: '转专业接收名额', link: '/study/transfer-quota' },
@@ -362,7 +399,6 @@ export default defineConfig({
         },
         {
           text: '延伸阅读',
-          collapsed: true,
           items: [{ text: '学生手册速查', link: '/about/handbook' }]
         }
       ],
@@ -395,7 +431,6 @@ export default defineConfig({
         },
         {
           text: '延伸阅读',
-          collapsed: true,
           items: [{ text: '奖助学金与综测', link: '/study/scholarship' }]
         }
       ],

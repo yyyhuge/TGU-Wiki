@@ -12,6 +12,13 @@
   --vp-c-brand-3: #74256a;
   --vp-c-brand-soft: rgba(116, 37, 106, 0.14);
 
+  /* 正文优先中文系统字体，Windows / macOS 观感一致 */
+  --vp-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Helvetica Neue', Arial, sans-serif;
+
+  /* 顶部导航半透明，配合 backdrop-filter */
+  --vp-nav-bg-color: rgba(255, 255, 255, 0.86);
+
   --vp-home-hero-name-color: transparent;
   --vp-home-hero-name-background: linear-gradient(120deg, #74256a 25%, #b06aa5);
   --vp-home-hero-image-background-image: linear-gradient(
@@ -27,6 +34,23 @@
   --vp-c-brand-2: #d9a0d0;
   --vp-c-brand-3: #8b2e7f;
   --vp-c-brand-soft: rgba(201, 139, 191, 0.16);
+  --vp-nav-bg-color: rgba(20, 20, 22, 0.86);
+}
+
+/* 文字选中 */
+::selection {
+  background: rgba(116, 37, 106, 0.2);
+}
+
+.dark ::selection {
+  background: rgba(201, 139, 191, 0.28);
+}
+
+/* ============================== 顶部导航 ============================== */
+
+.VPNavBar {
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  backdrop-filter: saturate(180%) blur(12px);
 }
 
 /* 导航栏校标：默认主题 .VPImage 带 margin-bottom:20px，会把 logo 顶出导航栏，必须清零。
@@ -40,25 +64,526 @@
   border-radius: 50%;
 }
 
-/* 首页大标题：默认 56px 会把"天津工业大学校园知识库"挤断成两行，压到 46px 保持单行 */
-@media (min-width: 960px) {
-  .VPHero .text {
-    max-width: none;
-    font-size: 46px;
-    line-height: 1.16;
+/* 品牌名旁加一枚小副标，窄屏隐藏 */
+.VPNavBarTitle .title {
+  gap: 0;
+}
+
+.VPNavBarTitle .title::after {
+  content: '天工 Wiki';
+  margin-left: 8px;
+  padding: 2px 7px;
+  border: 1px solid var(--vp-c-brand-soft);
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+  .VPNavBarTitle .title::after {
+    display: none;
   }
 }
 
-/* 表格在手机端横向滚动，避免撑破版心 */
-.vp-doc table {
-  display: block;
-  overflow-x: auto;
+/* 顶部导航当前栏目标记：底部细条，比整块描边更轻 */
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .button {
+  position: relative;
 }
 
-/* 侧栏当前页用天工紫的浅底，强化位置感 */
-.VPSidebarItem.is-active > .item > .link > .text {
+.VPNavBarMenuLink.active,
+.VPNavBarMenuGroup.active .button {
+  font-weight: 600;
+}
+
+.VPNavBarMenuLink.active::after,
+.VPNavBarMenuGroup.active .button::after {
+  content: '';
+  position: absolute;
+  right: 12px;
+  bottom: 14px;
+  left: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--vp-c-brand-1);
+}
+
+/* 顶栏右侧 GitHub 图标与外观切换：hover 给一点底色 */
+.VPSocialLink {
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.VPSocialLink:hover {
+  background: var(--vp-c-default-soft);
+}
+
+/* 768–1023px：顶栏放不下完整菜单，改为收起汉堡菜单，避免标题栏横向溢出 */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .VPNav .VPNavBarMenu {
+    display: none;
+  }
+
+  .VPNav .VPNavBarExtra {
+    display: none;
+  }
+
+  .VPNav .VPNavBarHamburger {
+    display: flex !important;
+  }
+
+  .VPNav .VPNavScreen {
+    display: block;
+  }
+}
+
+/* 本地搜索按钮 */
+.DocSearch-Button {
+  border-radius: 10px;
+}
+
+/* ============================== 侧栏与目录 ============================== */
+
+/* 侧栏当前页：浅紫底 + 加粗，扫一眼就知道自己在哪儿 */
+.VPSidebarItem.level-1 > .item,
+.VPSidebarItem.level-2 > .item,
+.VPSidebarItem.level-3 > .item {
+  margin: 1px -8px;
+  padding: 0 8px;
+  border-radius: 7px;
+  transition: background-color 0.2s;
+}
+
+.VPSidebarItem.level-1.is-link > .item:hover,
+.VPSidebarItem.level-2.is-link > .item:hover,
+.VPSidebarItem.level-3.is-link > .item:hover {
+  background: var(--vp-c-default-soft);
+}
+
+.VPSidebarItem.level-1.is-active > .item,
+.VPSidebarItem.level-2.is-active > .item,
+.VPSidebarItem.level-3.is-active > .item {
+  background: var(--vp-c-brand-soft);
+}
+
+.VPSidebarItem.level-1.is-active > .item > .link > .text,
+.VPSidebarItem.level-2.is-active > .item > .link > .text,
+.VPSidebarItem.level-3.is-active > .item > .link > .text {
+  font-weight: 600;
+}
+
+.VPSidebarItem.level-0 > .item > .text {
+  letter-spacing: 0.01em;
+}
+
+/* 右侧本页目录：当前标题更醒目 */
+.VPDocAsideOutline .outline-link {
+  transition: color 0.2s;
+}
+
+.VPDocAsideOutline .outline-link:hover {
   color: var(--vp-c-brand-1);
 }
+
+/* 顶部「本页目录」移动端条 */
+.VPLocalNav .menu-text,
+.VPLocalNav .title {
+  font-weight: 500;
+}
+
+/* ============================== 正文排版 ============================== */
+
+/* 标题下划线、间距 */
+.vp-doc h1 {
+  letter-spacing: -0.01em;
+}
+
+.vp-doc h2 {
+  letter-spacing: 0;
+}
+
+/* 行内代码与代码块 */
+.vp-doc :not(pre) > code {
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 0.88em;
+}
+
+.vp-doc div[class*='language-'] {
+  border-radius: 10px;
+}
+
+/* 提示块圆角与内边距 */
+.vp-doc .custom-block {
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.vp-doc .custom-block .custom-block-title {
+  margin-bottom: 6px;
+}
+
+/* 表格：外层可横向滚动，内层铺满版心 */
+.vp-doc .table-wrap {
+  margin: 18px 0;
+  overflow-x: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg);
+  -webkit-overflow-scrolling: touch;
+}
+
+.vp-doc .table-wrap:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.vp-doc .table-wrap table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  overflow: visible;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.vp-doc .table-wrap th,
+.vp-doc .table-wrap td {
+  padding: 10px 14px;
+  border: 0;
+  border-right: 1px solid var(--vp-c-divider);
+  border-bottom: 1px solid var(--vp-c-divider);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc .table-wrap th:last-child,
+.vp-doc .table-wrap td:last-child {
+  border-right: 0;
+}
+
+.vp-doc .table-wrap tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.vp-doc .table-wrap thead tr {
+  border-top: 0;
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc .table-wrap tbody tr {
+  background: transparent;
+}
+
+.vp-doc .table-wrap tbody tr:nth-child(2n) {
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc .table-wrap tbody tr {
+  transition: background-color 0.15s;
+}
+
+.vp-doc .table-wrap tbody tr:hover {
+  background: var(--vp-c-brand-soft);
+}
+
+.vp-doc .table-wrap th {
+  color: var(--vp-c-text-2);
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 首列保底宽度：「初始密码」这类四字标签不折成两行 */
+.vp-doc .table-wrap th:first-child,
+.vp-doc .table-wrap td:first-child {
+  min-width: 88px;
+}
+
+.vp-doc .table-wrap td {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* 多张手机截图并排：按原始宽度自动换行，附小字说明 */
+.shot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 14px 0 18px;
+}
+
+.shot-grid figure {
+  flex: 0 0 auto;
+  max-width: 100%;
+  margin: 0;
+}
+
+.shot-grid img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.shot-grid figcaption {
+  max-width: 24em;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+}
+
+.dark .shot-grid img {
+  box-shadow: none;
+}
+
+@media (max-width: 640px) {
+  .shot-grid {
+    gap: 10px 12px;
+  }
+
+  .shot-grid figure {
+    flex: 0 1 calc(50% - 6px);
+    max-width: calc(50% - 6px);
+  }
+
+  .shot-grid img {
+    width: 100%;
+  }
+
+  .shot-grid figcaption {
+    max-width: 100%;
+  }
+}
+
+/* 正文配图：轻圆角与描边，截图不糊在背景里 */
+.vp-doc p > img:only-child,
+.vp-doc p > a > img:only-child {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.dark .vp-doc p > img:only-child,
+.dark .vp-doc p > a > img:only-child {
+  box-shadow: none;
+}
+
+/* 链接 hover 下划线偏移，中文长链接更好认 */
+.vp-doc a {
+  text-underline-offset: 3px;
+}
+
+/* 列表与段落节奏 */
+.vp-doc li + li {
+  margin-top: 4px;
+}
+
+/* 长表格 / 长代码块在手机上的滚动条不占位 */
+.vp-doc .table-wrap::-webkit-scrollbar {
+  height: 6px;
+}
+
+.vp-doc .table-wrap::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--vp-c-divider);
+}
+
+/* ============================== 首页 Hero ============================== */
+
+/* 首页不放大型校徽：标题左对齐，桌面端保持单行/两行克制比例 */
+.VPHome .VPHero .main {
+  max-width: 860px;
+}
+
+@media (min-width: 960px) {
+  .VPHome .VPHero .name {
+    font-size: 56px;
+    line-height: 1.08;
+  }
+
+  .VPHome .VPHero .text {
+    max-width: 980px;
+    font-size: 44px;
+    line-height: 1.24;
+  }
+
+  .VPHome .VPHero .tagline {
+    max-width: 720px;
+    font-size: 21px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .VPHome .VPHero .text {
+    max-width: 1080px;
+    font-size: 46px;
+  }
+}
+
+/* 手机端 Hero：收紧间距，减少首屏占用 */
+@media (max-width: 639px) {
+  .VPHome .VPHero {
+    padding-top: calc(var(--vp-nav-height) + 20px);
+    padding-bottom: 32px;
+  }
+
+  .VPHome .VPHero .name {
+    font-size: 40px;
+    line-height: 1.1;
+  }
+
+  .VPHome .VPHero .text {
+    font-size: 28px;
+    line-height: 1.32;
+  }
+
+  .VPHome .VPHero .tagline {
+    padding-top: 6px;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .VPHome .VPHero .actions {
+    padding-top: 18px;
+  }
+}
+
+.VPHome .VPHero .actions .action {
+  padding: 6px;
+}
+
+/* 主按钮胶囊化 */
+.VPButton.medium {
+  border-radius: 999px;
+  padding: 0 20px;
+}
+
+.VPButton.brand {
+  box-shadow: 0 8px 20px -10px rgba(116, 37, 106, 0.65);
+}
+
+.VPButton.brand:hover {
+  box-shadow: 0 10px 24px -10px rgba(116, 37, 106, 0.75);
+}
+
+/* ============================== 首页功能卡片 ============================== */
+
+.VPFeature {
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s, background-color 0.25s;
+}
+
+.VPFeature.link:hover {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+  box-shadow: 0 14px 32px -18px rgba(116, 37, 106, 0.45);
+  transform: translateY(-2px);
+}
+
+.VPFeatures .VPFeature .box {
+  padding: 22px 22px 20px;
+}
+
+.VPFeatures .VPFeature .icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.VPFeatures .VPFeature .icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.VPFeatures .VPFeature .title {
+  color: var(--vp-c-text-1);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.VPFeatures .VPFeature .details {
+  padding-top: 6px;
+  color: var(--vp-c-text-2);
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.VPFeatures .VPFeature .link-text {
+  padding-top: 14px;
+}
+
+.VPFeatures .VPFeature .link-text-value {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.VPFeatures .VPFeature .link-text-icon {
+  transition: transform 0.2s;
+}
+
+.VPFeatures .VPFeature:hover .link-text-icon {
+  transform: translateX(3px);
+}
+
+@media (max-width: 640px) {
+  .VPFeatures .VPFeature .box {
+    padding: 18px;
+  }
+}
+
+/* ============================== 首页正文区 ============================== */
+
+.VPHome .vp-doc h2 {
+  margin-top: 52px;
+  padding-top: 0;
+  border-top: 0;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.VPHome .vp-doc h2:first-child {
+  margin-top: 16px;
+}
+
+.VPHome .vp-doc .table-wrap {
+  margin-top: 14px;
+}
+
+/* 常见问题表：第一列问题加粗、第二列链接带箭头感 */
+.VPHome .vp-doc .table-wrap td:first-child {
+  color: var(--vp-c-text-1);
+  font-weight: 500;
+}
+
+.VPHome .vp-doc .table-wrap th {
+  white-space: normal;
+}
+
+/* 首页段落更舒展 */
+.VPHome .vp-doc p,
+.VPHome .vp-doc li {
+  line-height: 1.8;
+}
+
+/* ============================== 兼容旧组件样式 ============================== */
 
 /* 过期提醒横幅（配合 frontmatter 的 updated 使用） */
 .stale-banner {
@@ -110,9 +635,19 @@
 }
 
 @media (max-width: 640px) {
-  .icon-grid img { width: 60px; height: 60px; }
-  .qr-grid img { width: 120px; height: 120px; }
-  .figure-grid img { max-width: 100%; }
+  .icon-grid img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .qr-grid img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .figure-grid img {
+    max-width: 100%;
+  }
 }
 
 /* 表格里的 App 图标 */
@@ -161,7 +696,11 @@
   gap: 16px;
   margin: 16px 0;
 }
-.video-grid figure { margin: 0; }
+
+.video-grid figure {
+  margin: 0;
+}
+
 .video-grid video {
   width: 100%;
   max-height: 460px;
@@ -170,9 +709,26 @@
   background: #0b0b0b;
   display: block;
 }
+
 .video-grid figcaption {
   font-size: 13px;
   color: var(--vp-c-text-2);
   margin-top: 6px;
   line-height: 1.5;
+}
+
+/* 页面顶部元信息卡片的旧样式已迁移进 PageMeta.vue 组件 */
+
+/* 减少动画偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .VPFeature,
+  .VPFeature .link-text-icon,
+  .VPSidebarItem .item,
+  .VPButton {
+    transition: none;
+  }
+
+  .VPFeature.link:hover {
+    transform: none;
+  }
 }

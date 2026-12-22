@@ -149,6 +149,7 @@ verified: false
 
 ## 相关页面
 
-- [体育场馆与阳光跑](/life/sports)
+- [体育场馆](/life/sports)
+- [体育课免修申请（学生端）](/life/pe-exemption)：符合体测/竞赛条件可免修体育课
 - [常用软件与账号](/life/apps)：闪动校园登录与绑定
 - [综合素质评价](/study/evaluation)：体育素质占综测 6%

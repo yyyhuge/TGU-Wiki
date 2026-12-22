@@ -2,7 +2,7 @@
 title: 贡献指南
 description: 三种参与方式，不会写代码也能贡献
 tags: [关于, 贡献]
-updated: 2026-11-29
+updated: 2026-12-22
 source:
   - 本站编辑组
 verified: true
@@ -76,3 +76,10 @@ npm run dev      # 本地预览 http://localhost:5173
 | 技术 | 待认领 | 构建、部署、组件 |
 
 想认领一个板块，在 Issue 里说一声即可。
+
+## 相关页面
+
+- [写作规范](/about/style-guide)：Frontmatter、结构与图片规范
+- [更新日志](/about/changelog)：站点最近改了什么
+- [免责声明](/about/disclaimer)：内容时效与版权说明
+- [友链 · 其他高校 Wiki](/about/friends)：同类校园知识库

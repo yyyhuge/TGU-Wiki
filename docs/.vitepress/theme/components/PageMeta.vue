@@ -52,54 +52,54 @@ const note = computed<string>(() => String(frontmatter.value.note ?? ''))
 
 <template>
   <div v-if="visible" class="page-meta">
-    <p v-if="stale" class="stale-banner">
+    <p v-if="stale" class="stale-banner" role="status">
       <strong>⚠ 内容可能过期</strong>：{{ staleText }}
     </p>
 
-    <dl v-if="source.length || updated || verified !== null || appliesTo" class="meta-list">
-      <template v-if="appliesTo">
-        <dt>适用范围</dt>
-        <dd>{{ appliesTo }}</dd>
-      </template>
+    <div v-if="source.length || updated || verified !== null || appliesTo" class="meta-bar">
+      <span v-if="appliesTo" class="meta-chip">
+        <span class="meta-k">适用</span>
+        <span class="meta-v">{{ appliesTo }}</span>
+      </span>
 
-      <template v-if="updated">
-        <dt>最后核实</dt>
-        <dd>
-          <time :datetime="updated">{{ updated }}</time>
-          <span v-if="verified === true" class="badge ok">已核实</span>
-          <span v-else-if="verified === false" class="badge warn">待核实</span>
-        </dd>
-      </template>
+      <span v-if="updated" class="meta-chip">
+        <span class="meta-k">核实</span>
+        <time class="meta-v" :datetime="updated">{{ updated }}</time>
+        <span v-if="verified === true" class="badge ok" title="已对照学校官方来源核对">已核实</span>
+        <span v-else-if="verified === false" class="badge warn" title="内容待进一步核实">待核实</span>
+      </span>
 
-      <template v-if="source.length">
-        <dt>来源</dt>
-        <dd>
-          <ul class="src">
-            <li v-for="s in source" :key="s">{{ s }}</li>
-          </ul>
-        </dd>
-      </template>
-    </dl>
+      <details v-if="source.length" class="meta-src">
+        <summary class="meta-chip">
+          <span class="meta-k">来源</span>
+          <span class="meta-v src-preview">{{ source[0] }}</span>
+          <span v-if="source.length > 1" class="src-count">等 {{ source.length }} 条</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </summary>
+        <ul class="src">
+          <li v-for="s in source" :key="s">{{ s }}</li>
+        </ul>
+      </details>
+
+      <a
+        class="meta-edit"
+        :href="`https://github.com/yyyhuge/TGU-Wiki/edit/main/docs/${page.relativePath}`"
+        target="_blank"
+        rel="noreferrer"
+      >
+        改这一页
+      </a>
+    </div>
 
     <p v-if="note" class="meta-note">{{ note }}</p>
-
-    <p class="meta-edit">
-      <a :href="`https://github.com/yyyhuge/TGU-Wiki/edit/main/docs/${page.relativePath}`" target="_blank" rel="noreferrer">
-        发现错误？直接改这一页
-      </a>
-    </p>
   </div>
 </template>
 
 <style scoped>
 .page-meta {
-  margin: 20px 0 8px;
-  padding: 12px 16px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 10px;
-  background: var(--vp-c-bg-soft);
-  font-size: 13px;
-  line-height: 1.7;
+  margin: 20px 0 4px;
+  font-size: 12.5px;
+  line-height: 1.6;
   color: var(--vp-c-text-2);
 }
 
@@ -113,77 +113,166 @@ const note = computed<string>(() => String(frontmatter.value.note ?? ''))
   color: var(--vp-c-text-1);
 }
 
-.meta-list {
-  display: grid;
-  grid-template-columns: 64px minmax(0, 1fr);
-  gap: 4px 10px;
-  margin: 0;
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
 }
 
-.meta-list dt {
+.meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  padding: 2px 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+  white-space: nowrap;
+}
+
+.meta-k {
+  font-size: 11px;
   color: var(--vp-c-text-3);
+  letter-spacing: 0.02em;
 }
 
-.meta-list dd {
-  margin: 0;
+.meta-v {
   color: var(--vp-c-text-1);
+  font-weight: 500;
 }
 
 .badge {
   display: inline-block;
-  margin-left: 8px;
   padding: 0 6px;
-  border-radius: 4px;
-  font-size: 12px;
-  line-height: 18px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 17px;
 }
 
 .badge.ok {
-  color: #1a7f37;
-  background: rgba(26, 127, 55, 0.12);
+  color: #15803d;
+  background: rgba(34, 197, 94, 0.14);
 }
 
 .badge.warn {
-  color: #b26a00;
-  background: rgba(178, 106, 0, 0.14);
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.16);
+}
+
+.dark .badge.ok {
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.14);
+}
+
+.dark .badge.warn {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.14);
+}
+
+.meta-src {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.meta-src summary {
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.meta-src summary::-webkit-details-marker {
+  display: none;
+}
+
+.meta-src summary:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.meta-src summary:hover .meta-v {
+  color: var(--vp-c-brand-1);
+}
+
+.src-preview {
+  max-width: 165px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.src-count {
+  font-size: 11px;
+  color: var(--vp-c-text-3);
+  white-space: nowrap;
+}
+
+.chev {
+  font-size: 11px;
+  color: var(--vp-c-text-3);
+  transition: transform 0.2s ease;
+}
+
+.meta-src[open] .chev {
+  transform: rotate(180deg);
+}
+
+.meta-src[open] {
+  flex-basis: 100%;
+  order: 5;
 }
 
 .src {
-  margin: 0;
-  padding-left: 16px;
+  margin: 6px 0 2px;
+  padding: 8px 12px 8px 26px;
+  border-left: 2px solid var(--vp-c-divider);
+  border-radius: 0 6px 6px 0;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
 }
 
 .src li {
-  margin: 0;
-}
-
-.meta-note {
-  margin: 8px 0 0;
-  color: var(--vp-c-text-3);
+  margin: 2px 0;
 }
 
 .meta-edit {
-  margin: 8px 0 0;
+  margin-left: 0;
+  padding: 2px 4px;
+  color: var(--vp-c-text-3);
   font-size: 12px;
-}
-
-.meta-edit a {
-  color: var(--vp-c-brand-1);
   text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
 }
 
-.meta-edit a:hover {
-  text-decoration: underline;
+.meta-edit:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.meta-note {
+  margin: 6px 0 0;
+  color: var(--vp-c-text-3);
 }
 
 @media (max-width: 640px) {
-  .meta-list {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 2px;
+  .page-meta {
+    margin-top: 14px;
   }
 
-  .meta-list dt {
-    font-size: 12px;
+  .src-preview {
+    max-width: 130px;
+  }
+
+  .meta-edit {
+    margin-left: 0;
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chev,
+  .meta-edit {
+    transition: none;
   }
 }
 </style>

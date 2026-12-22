@@ -2,7 +2,7 @@
 title: 免责声明
 description: 天工 Wiki 的非官方性质、内容边界与责任说明
 tags: [关于]
-updated: 2026-11-29
+updated: 2026-12-22
 source:
   - 本站编辑组
 verified: true
@@ -38,3 +38,9 @@ verified: true
 ## 五、纠错与下架
 
 发现错误或认为内容不当，请在仓库提交 Issue，或联系维护者。我们承诺 **7 日内响应**；涉及隐私与侵权的，**24 小时内先行下架**再核查。
+
+## 相关页面
+
+- [贡献指南](/about/contributing)：参与共建与纠错方式
+- [常用网址与电话](/about/links)：学校官方入口，规则以官方为准
+- [学生手册全文](/handbook/)：校内规章的正式文本
