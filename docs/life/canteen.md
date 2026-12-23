@@ -2,7 +2,7 @@
 title: 食堂
 description: 七个餐厅的位置、楼层与品类，附营业时间与人均
 tags: [生活, 食堂]
-updated: 2026-11-29
+updated: 2026-12-23
 appliesTo: 2026-2027学年
 source:
   - 天津工业大学后勤管理处公开信息
@@ -85,15 +85,11 @@ verified: true
 
 新中式炸鸡，古法腌制后现炸，主打"外皮爆汁"。晚上食堂收档后还开，是晚课回来最香的一口。
 
-![西苑食堂窗口实拍](/img/sources/meishi/03.webp)
-
 ![西苑食堂窗口实拍](/img/sources/meishi/04.webp)
 
 **一楼 · 爆汁面**
 
 铁板现炒，面条裹着洋葱滋啦作响，最后淋秘制酱料，麻辣和酸甜两种口味。
-
-![西苑食堂窗口实拍](/img/sources/meishi/07.webp)
 
 ![西苑食堂窗口实拍](/img/sources/meishi/08.webp)
 
@@ -103,19 +99,13 @@ verified: true
 
 ![西苑食堂窗口实拍](/img/sources/meishi/09.webp)
 
-![西苑食堂窗口实拍](/img/sources/meishi/10.webp)
-
 **一楼 · 瓦罐汤 + 南昌拌粉**
 
 皮蛋肉饼汤、香菇排骨汤、玉米排骨汤，早上喝一盅最舒服；拌粉配剁椒花生米、萝卜丁，松散柔韧。
 
-![西苑食堂窗口实拍](/img/sources/meishi/11.webp)
-
 **二楼 · 哥肥肠鸡**
 
 肥肠处理干净、只留软糯，鸡肉吸饱汤汁，重口但下饭。
-
-![西苑食堂窗口实拍](/img/sources/meishi/15.webp)
 
 ![西苑食堂窗口实拍](/img/sources/meishi/16.webp)
 
@@ -123,14 +113,11 @@ verified: true
 
 红油辣子是灵魂，配脆青菜和肉酱，标准川味。
 
-![西苑食堂窗口实拍](/img/sources/meishi/17.webp)
-
 ![西苑食堂窗口实拍](/img/sources/meishi/18.webp)
 
 **二楼 · 河南烩面**
 
 手工宽面 + 慢炖骨汤，中原口味，冬天最合适。
-
 
 ![西苑食堂窗口实拍](/img/sources/meishi/20.webp)
 
@@ -140,13 +127,9 @@ verified: true
 
 ![西苑食堂窗口实拍](/img/sources/meishi/22.webp)
 
-![西苑食堂窗口实拍](/img/sources/meishi/23.webp)
-
 **二楼 · 滑蛋饭 / 石锅饭 / 捞香婆香肉饭**
 
 滑蛋饭是"金衣盖饭"，石锅饭端上来还在翻滚、可以自己加辣，香肉饭用盆装、卤汁拌饭。
-
-![西苑食堂窗口实拍](/img/sources/meishi/26.webp)
 
 ![西苑食堂窗口实拍](/img/sources/meishi/28.webp)
 
